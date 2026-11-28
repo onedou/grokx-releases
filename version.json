@@ -2,8 +2,8 @@
   "version": "0.100.1",
   "date": "2026-11-28",
   "notes": {
-    "zh-CN": "优化 Bot 头部标签页（对话/记忆/技能/设置）的垂直居中对齐与悬停高亮范围，使其与头像、名称及分隔线保持一致的视觉中心。macOS 为开发签名，未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。",
-    "en": "Vertically centered Bot header tabs (Chat/Memory/Skills/Settings) and expanded their hover highlight to match the full tab height above the bottom indicator, aligning cleanly with the avatar, title, and divider. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The iOS IPA is development-signed and installs only on registered team devices."
+    "zh-CN": "修复后台 Bot 在模型目录尚未加载时，历史含工具图片的纯文本消息被误拦截无法送达；首页输入区模型/用量等芯片在深色主题下对比度与悬停态优化，Fusion 模式标签与分隔更清晰，Bot 头部标签页垂直居中与悬停高亮范围对齐。macOS 为开发签名，未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。",
+    "en": "Fixes text delivery to a background Bot being wrongly blocked when its model catalog is not loaded yet but history contains tool images; improves home composer chip contrast/hover in the dark theme, clarifies Fusion mode label/divider, and aligns Bot header tabs vertically with full-height hover. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The iOS IPA is development-signed and installs only on registered team devices."
   },
   "downloads": {
     "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.100.1/GrokX_0.100.1_universal.dmg",
@@ -16,15 +16,15 @@
   "platforms": {
     "darwin-universal": {
       "url": "https://github.com/onedou/grokx-releases/releases/download/v0.100.1/GrokX.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUZudURCN3B1bTFnd21Zd2Q3VHg1Tlo4RW9GWVlsdUo4bVhGeWFJWk1Qai9mait4M284aTA1dktJV2ttL1dpNndVNURseUJvazNxUW8yWGFmT2prTkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2Njk3CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTAwLjEKcng3dkhSSk9aeUtsd2UxMUUrRUw0Y3N4Rk04RkdWZW1LditUdnUzVmZxbWU2d3h1bTJ2ZHRiYlNoaUdzTDFQSjZYcTE5NW9EVWlGQVJ6bVVHaXVVQ3c9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYVBITWJYTmZ4RjhENm9jSGRJMmZQTjNQLzJkYU1oejFQZXNzWXdudWN5Wnp4bS9rVktPdHRoZVJBOHpJak5xTXQxV1RHbzZJWExlYi9jQ215di9VU1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc4MTAwCWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTAwLjEKVmd3d0lXNjB3WFR0TzE3TWR5cEY1R1RqWGxIM0srZXVDSVFaNUsyV2RxemZqZUtkTi96ZmdIZUtlSnUyaXExaitBblJ0MkU0SXpETkw1Y2l2YnFUQmc9PQo="
     },
     "windows-x86_64": {
       "url": "https://github.com/onedou/grokx-releases/releases/download/v0.100.1/GrokX_0.100.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUhjRzRpaS9uZUQ0TTNCVGd6OUk1RlN3RVdzTjRwKzVrYk5zTG94L0xkaUVRWlN0RkRkTFFGRERQMS9xamd2RGhjRzlUMFk2emRISVNPb1RiaDhydUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2OTg1CWZpbGU6R3Jva1hfMC4xMDAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMDAuMQpRb1ZsaVUwSmVKYmNJei9ZRG5oa2ZWSCtLK0hMNmhadGlHOVZlSVNYeG9YZWROTTNVMHpENFNrRzAybmRKMnE0eEFxeFVWM25aYWo0MHR2ci9GNVpBQT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUNBK3FYQTNORWF3ZzBHMy8wQ3JMM0lvZ3A2V1R4NzdaTXg2a1htd3c3UWF0Z1JqS3cyNk9ISnNJNVgzeUFxWjlKWFRqYi9EbnFxRzlBU3AvMzZ5REFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc4ODQxCWZpbGU6R3Jva1hfMC4xMDAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMDAuMQpEWFJQMmJ5Uk05S3I5elROUHRxNVNsOGdIU3dSS2tyMTNkRkdrQVRjcXRMMjlNckRNeFlTQnNXcURVdWgyU1pFUGtLNmFFeUREOEI1dXEvMjFZSmlCUT09Cg=="
     },
     "windows-aarch64": {
       "url": "https://github.com/onedou/grokx-releases/releases/download/v0.100.1/GrokX_0.100.1_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUdmeHZkNFhtOC9xU3dLUmg3dzR2RlhySCtGSm1jc3c5OEwzSUtmSVR4eUZxMlJ2RHdrSzNrdmFIVjdhNTJLTWR6cWRvMkJNb2JiNWJOZjBNR2EzWkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc3MTM4CWZpbGU6R3Jva1hfMC4xMDAuMV9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwMC4xClhoellURWJnbWZleFdOekMvWENIbGxvcmlrdGIvSHpoNmx6azhEbS9pZG13VWZJcHN4UXorYXExU2RGdHRhNXB6dHR4TGt3Q0tFRmcweU0zbG1HL0RBPT0K"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUt3VW9xMFJZQXczb1o1aXJ5cEJ4bGdldGthNVB1MXlzSlMxTmszVFpZWjJwNlNSbXVaSjlsZVhBV2Z2andQVmhSay9iS29DRnBCKzBndDh5NTFNY1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc5MDAwCWZpbGU6R3Jva1hfMC4xMDAuMV9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwMC4xCncyU1NtV2IxcXlpNXZFdVQzK3JKRDNmd1IzS0ZOeEpQZjB6Z0VFaDVZc1BtSlJyQW4yL0dGUXNNanQ2NXA0OUkrVUVOazNQWVhtRlArS1lWOXVKSkN3PT0K"
     }
   }
 }
