@@ -1,30 +1,30 @@
 {
-  "version": "0.99.2",
+  "version": "0.99.3",
   "date": "2026-11-28",
   "notes": {
-    "zh-CN": "修复流式生成时轻滚向上会被拉回底部的问题。生成中和生成结束后，向上、向下滚动均立即响应。滚回底部后会继续跟随新输出。 macOS 为开发签名，未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。",
-    "en": "Fixed small upward wheel movements being pulled back to the bottom while a reply streams. Scrolling up or down responds immediately during and after generation. Returning to the bottom resumes following the reply. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The iOS IPA is development-signed and installs only on registered team devices."
+    "zh-CN": "修复 Bot 间消息发送可能出现的重复发送与并发竞争问题：新增规范化指纹三级防重（单回复内别名/空白折叠、收件箱队列与在途去重、跨回合 30 秒防重窗口及失败回滚），统一会话发送互斥锁并防止 Bot 收件箱抢占用户引导发送（steerWait）过渡窗口，隔离重试/Fusion 修正响应并按原因聚合转发提示。macOS 为开发签名，未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。",
+    "en": "Fixed duplicate deliveries and concurrent send races in Bot-to-Bot messaging: added three-layer normalized fingerprint deduplication (in-reply alias/whitespace folding, pending + in-flight inbox dedup, and a 30s cross-turn window with rollback on failure), unified per-session send locking so Bot inbox draining cannot preempt an active user steerWait settle window, isolated retry/Fusion fix responses, and aggregated per-reason forwarding notices. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The iOS IPA is development-signed and installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.99.2/GrokX_0.99.2_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.99.2/GrokX_0.99.2_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.99.2/GrokX_0.99.2_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.99.2/GrokX-mobile-0.99.2.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.99.2/GrokX-mobile-0.99.2-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.99.3/GrokX_0.99.3_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.99.3/GrokX_0.99.3_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.99.3/GrokX_0.99.3_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.99.3/GrokX-mobile-0.99.3.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.99.3/GrokX-mobile-0.99.3-debug.apk"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {
     "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.99.2/GrokX_0.99.2_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUpZQVp3R3lzS2IzMCszYnBOZG5yeUtIaTlNTlpvMU03MHNlOTJQbTVJODJhMXBKb2xDdTFESExXYkh5eE9aam5sT3l4Yi9EYUZqM2l6QlhycDgvQlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY5MjA1CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuOTkuMgo1a3dNWEJQWmkyU3lIN21wZEFHSkN5THZsa3NGZCtUZm1mOWZQWFI5T3R1a0tlRzZ6TnlYZUlxTjM5SGNSaFVkMXV6ZE4vUklidE9UN0FGVlFOMkhDQT09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.99.3/GrokX_0.99.3_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUhGcFlFcXNBREhCZ3JRdm5JZW9FMzFWVXUrcTVmS0FvYiszSTVhWUpwMDQ4enp4TU1tbGg1S1RKYmczRUdYZFBzTGpJWWxyZzE0dzY1b1JNMGdzendzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcwMDU2CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuOTkuMwpqVHlsWHd2S1Q3TTByTXpRTDZITDJxaVVhaHZqb3ZsQUh0TlV6emJ2RUU5T2xsK2dMTlI0UWwvT2VjWncxUUNmeVU2UWFjNXhsT1VvaWlnY21hTUVDUT09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.99.2/GrokX_0.99.2_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUpXOE9BMDlvdEUyTWZTNVlWUUp2ajc3ZGV6MGNlN3c1V09hZmYvSjZlTDVZeTlNZXlUeXYvL0dVN2RXbjV1RXV4UlRXUHM5bVNFNmV6M3VxTThhZ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY5MTkzCWZpbGU6R3Jva1hfMC45OS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjk5LjIKNGxnVXJhNllTdlZoVXBrTnhRQ3RwTG5ZTHR2c3BsRkF2NjhqZ3Q5YlhHZ3I4YWlVR2lhNDNzU0xJN0pOamNXMitoWDNXb0dicmEyOUhnbG85Ykx1Qnc9PQo="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.99.3/GrokX_0.99.3_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYVBjVWp2LzJGQ2hXQkVNSlBIV1hSN3MvVG03dkVIZ2lHcXlxL2RIekdFY2c2SVNTOHNvM0h4SFBJbkFqOUlKQkt4Q3RLNjgvR3N1ejZCYmpPNlIwVEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyODQzCWZpbGU6R3Jva1hfMC45OS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjk5LjMKb3BoL2FzTGxROHlSZkdsa3ZoditCOVpyNXVsSnpnVzN0WUNFZzFDREU3TERkMmN0MnZIOGI4REtmMitNYnkxYjJWbXNUTHkxY015ODlqVXYxTTRRQWc9PQo="
     },
     "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.99.2/GrokX_0.99.2_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUMwK3loeXRYZ2E5NSt2OVNOTEhFbDZwajFxWVBaWUs5MXBobmV1TDBCaXVaRlM2cGhoNkozak5iTWY3R2t2bnY2SlpqWWh5Smw0RTl4ZDRvdTQ1Y1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY5MzMzCWZpbGU6R3Jva1hfMC45OS4yX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTkuMgpXVy84Y3M5cktXOVgwTk5Yd042SS91M0VOQWhWNDRNMnZ6VjlpbVFpa3QvMDVzVmkxbkQ1c081MzdHUk0xOTNEM0lvcVFINkpnZytZQ2c0RjR6TDZEUT09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.99.3/GrokX_0.99.3_arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYVAwWm5CeFJlSjU0MGJUYXZyZ0pSMWdCU2hxeTI0Z3k3M3V5ZU1oTnJkWWxHenNoazBpSEhqZjJCWE9BVFkxYjN1d1lObTI4cC9SeGZibVZUYWFJeWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODczMDQ2CWZpbGU6R3Jva1hfMC45OS4zX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOTkuMwpvRitwV2IrN2dFM3RPdEEyeXpQaGUvcnNYVmUwUkNHaFZ0MlNqOE5hOXpLYmNId1Jzdm0rMjB4SUgydlRWQWJxNkgxZkFUanQ3a09OWkNMVkNJd3BCUT09Cg=="
     }
   }
 }

@@ -48,8 +48,13 @@
     <p data-en="See what changed in each public release of GrokX, from newest to oldest.">从新到旧查看 GrokX 各公开版本的改动和安装包。</p>
   </header>
   <ol class="releases">
+    <li id="v0.99.3">
+      <div class="release-version"><h2>v0.99.3</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <p data-en="Fixed duplicate deliveries and concurrent send races in Bot-to-Bot messaging: added three-layer normalized fingerprint deduplication (in-reply alias/whitespace folding, pending + in-flight inbox dedup, and a 30s cross-turn window with rollback on failure), unified per-session send locking so Bot inbox draining cannot preempt an active user steerWait settle window, isolated retry/Fusion fix responses, and aggregated per-reason forwarding notices. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The iOS IPA is development-signed and installs only on registered team devices.">修复 Bot 间消息发送可能出现的重复发送与并发竞争问题：新增规范化指纹三级防重（单回复内别名/空白折叠、收件箱队列与在途去重、跨回合 30 秒防重窗口及失败回滚），统一会话发送互斥锁并防止 Bot 收件箱抢占用户引导发送（steerWait）过渡窗口，隔离重试/Fusion 修正响应并按原因聚合转发提示。macOS 为开发签名，未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。</p>
+      <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.99.3"><span data-en="Installers">安装包</span> <span class="sr-only">v0.99.3</span><span aria-hidden="true">↗</span></a>
+    </li>
     <li id="v0.99.2">
-      <div class="release-version"><h2>v0.99.2</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <div class="release-version"><h2>v0.99.2</h2></div>
       <p data-en="Fixed small upward wheel movements being pulled back to the bottom while a reply streams. Scrolling up or down responds immediately during and after generation. Returning to the bottom resumes following the reply. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The iOS IPA is development-signed and installs only on registered team devices.">修复流式生成时轻滚向上会被拉回底部的问题。生成中和生成结束后，向上、向下滚动均立即响应。滚回底部后会继续跟随新输出。 macOS 为开发签名，未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。</p>
       <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.99.2"><span data-en="Installers">安装包</span> <span class="sr-only">v0.99.2</span><span aria-hidden="true">↗</span></a>
     </li>
