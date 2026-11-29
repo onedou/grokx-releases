@@ -1,30 +1,30 @@
 {
-  "version": "0.100.3",
+  "version": "0.101.0",
   "date": "2026-11-29",
   "notes": {
-    "zh-CN": "修复 Antigravity 的用户问答。选项现在会在 GrokX 聊天中显示为可提交的表单，支持多题、多选和自由填写。macOS 为开发签名，未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅适用于团队已注册的设备。",
-    "en": "Fixes Antigravity interactive questions in GrokX. The chat now displays a form for submitting answers, including multiple questions, multiple selections, and free-text responses. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The iOS IPA is development-signed and installs only on registered team devices."
+    "zh-CN": "重构 Chat、App 与内置浏览器模块结构，拆分超过 2000 行的代码文件以提升可维护性；新增顶栏会话累计工作计时与每轮耗时明细；优化截屏体验（默认保留主窗口，按 Option 隐藏）、Antigravity 用量与配额实时同步，以及桌面端自动更新清单优先获取最新版本。macOS 为开发签名，未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅适用于团队已注册的设备。",
+    "en": "Refactors Chat, App, and the native browser backend into focused modules under 2,000 lines; adds a cumulative session work clock with per-turn breakdown in the header; keeps the main window visible by default during region screenshots (hold Option to hide), improves live Antigravity usage/quota sync, and prefers the freshest update manifest. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The iOS IPA is development-signed and installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.100.3/GrokX_0.100.3_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.100.3/GrokX_0.100.3_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.100.3/GrokX_0.100.3_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.100.3/GrokX-mobile-0.100.3.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.100.3/GrokX-mobile-0.100.3-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.101.0/GrokX_0.101.0_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.101.0/GrokX_0.101.0_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.101.0/GrokX_0.101.0_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.101.0/GrokX-mobile-0.101.0.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.101.0/GrokX-mobile-0.101.0-debug.apk"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {
     "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.100.3/GrokX_0.100.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUtxS283Mi8xRTBjYVZFaU5teHIxOENwekduYnlqMS9va0ZRT01sK1lKZE5RcE0ycjRwdE1KelJzVGtPNlY5TkJpSDUwcDh5dEFmZVRKOE1ZRHRpWWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE4NjMxCWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTAwLjMKSHZCS2ovQlRMZG5XUmpBeFEyZFNOVmFxcGtpaHgxdk5aQ3d4NnZoY0VGYUwzQWhNaTdreWZsakdzV0xSVzRSUHh1MUVsN2Nra1NTMHpRM2tEdGtGQ1E9PQo="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.101.0/GrokX_0.101.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUk5RUNBUy82UG5zVEtkemhZQmxuTWlPVkhkOGdObTlBUXVGZlU2VTdYUEJxa1pWdzZSNFNGTXhZclNGTlZiUWx1Y2hoZnBIQTloUS9DTzZSSStFNUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIwODczCWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTAxLjAKbHpLRGpsRUd1ZVdZNjlta1FOUEhUNWV2cUprN3ZObW9yTEdNQlpaTlY4MWp6THVFbmFlcWpBZmdodVM4cEs2MlJDcGF5emh2RUhVRVhlUWtHWSttQ3c9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.100.3/GrokX_0.100.3_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUNCcWRtdm4ycHUxL1BIZmJ2L3FmamErSjR0Mm85M1BCcVEvRUUvQTlPWVU1VkViQ0l5cUhpYjFuV3FOTndUeE82Y1RJSGZEYktNeGNVWk4zZzFsWEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE4NzAyCWZpbGU6R3Jva1hfMC4xMDAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMDAuMwo5NUpiakNaMHFSNUZpSjlMeFRCRW9oWkdhRG5FTnBtcFZwRDZ5Y1RvVHpsZ2xubDdqL3Q2ejZPY2hFL3ZEK2JvK285RGxpOFAzd0wzcEd4bnZIWHpEUT09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.101.0/GrokX_0.101.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUtrSU9LZUxpWFlOandFamNWQ0RhMUVVZ3lOb1pjdHpFRXd1Y3JPUnFuZG1XS0gxa3U2WkM2N1I0Z3JkZmdzWjg1NVUwTVBkMEcxUDM3dDNUMmN0dGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIxMTE5CWZpbGU6R3Jva1hfMC4xMDEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMDEuMApvblRLZlZFOVo5NC9FSCtwYk1DdE9mMWJ3VFJHdHlkbDc5R0h3UEt0Q1dqaEhvTDJ3UHhXVWJGaVZJSThKQ09SejhWRm44Qjd5OHR0SkJoSDVOZFJDdz09Cg=="
     },
     "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.100.3/GrokX_0.100.3_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUQzNXEwc1FBeEttUnJ5bWhBdWVpTFNIczZiZXR5dnRoWlpRUmt5SEwzUVJVT3RWUFo2VnhmSG1VS0ZsMTIrZmhsYzViM2J1ZmVkaXppdVQ0Y3EzWkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE4ODIwCWZpbGU6R3Jva1hfMC4xMDAuM19hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwMC4zClRUcjJab0dXR20rRFMyaVVIR0prU2xxVVZRZ0IveDdwMEJnSEYraDdldE9CNU1aVlE1dUFGVUVCd3ZtcXF1UWIxdGttV0tGdGwvbUl2NDdTMmFvYkJBPT0K"
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.101.0/GrokX_0.101.0_arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUM0aWZidWYwZ0hmOXhzU0ltL0g4Z0pyeURLREVqeHpsQ21DblRma1hsVElVaGFnd012Zm9Ia1crMmNKQVJyT1FmVVhyYitWeHVZcEEzL2hQc0pldmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIxMjAyCWZpbGU6R3Jva1hfMC4xMDEuMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwMS4wCmtNRUVXNElnTmFaU3ZkdWNVUzB0U0k1S1dZZlhONnBvNWg0bXduTU9JbEpaS2czRlVTMTlLU0hZM0dLR3V6S0dnNTgyUGo2K3hyaGZKVVkzMUhabURnPT0K"
     }
   }
 }
