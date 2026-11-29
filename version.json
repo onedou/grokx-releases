@@ -1,30 +1,16 @@
 {
-  "version": "0.104.0",
+  "version": "0.105.0",
   "date": "2026-11-29",
   "notes": {
-    "zh-CN": "内置 GrokX Agent 可以读取工作目录中的文本，并在上下文接近模型窗口时把较早的对话摘要后继续。工具调用按当前会话权限确认，停止会取消正在进行的请求。回复改为流式显示。Android APK 为调试签名。iOS IPA 为开发签名，只能安装到该团队已注册的设备。",
-    "en": "The built-in GrokX agent can read text files in the working directory and summarize earlier messages when the context nears the model window. Tool calls follow the session permission mode, and Stop cancels the request in progress. Replies now stream as they arrive. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
+    "zh-CN": "桌面自动更新更换了签名密钥。请从官方发布页下载对应的 macOS 或 Windows 安装包，手动覆盖安装一次。安装后可用一键更新接收后续版本。 内置 GrokX Agent 可在工作目录中浏览目录和搜索文本，并在同一轮中连续执行多步工具调用。修复会话用时浮层右侧的多余空隙。Android APK 使用调试签名，证书与公开版 0.104.0 不同，无法覆盖安装。iOS IPA 使用开发签名，仅支持团队已注册的设备。",
+    "en": "Desktop updates use a new signing key. Download the macOS or Windows installer from the official release page and install it over your current version once. Later releases can be installed through in-app updates. The built-in GrokX agent can browse directories and search text within the working directory, and run multiple tool steps in a single turn. Fixed extra space on the right of the time-per-turn popover. The Android APK uses a different debug certificate from the public 0.104.0 build and cannot update it in place. The development-signed iOS IPA installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.104.0/GrokX_0.104.0_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.104.0/GrokX_0.104.0_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.104.0/GrokX_0.104.0_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.104.0/GrokX-mobile-0.104.0.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.104.0/GrokX-mobile-0.104.0-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX_0.105.0_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX_0.105.0_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX_0.105.0_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX-mobile-0.105.0.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX-mobile-0.105.0-debug.apk"
   },
-  "site": "https://grokx.bel.org.cn",
-  "platforms": {
-    "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.104.0/GrokX_0.104.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYU1JWXlpS3NIT2NnODc3bnUzdFhTNjhpTzc3azV0cnpuMHN3ejNBSzM1WlBVOCtlVzVQb1p4T1ZpbElYeklPb3FrcTFoYzNIMVdEbzE0R3A0QVc0OUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NDg4CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTA0LjAKdWFVOC9jV0RDay8xMllpb3BUc0Q1RUpIMDB2a0RCUEFFaHdma0gyNmxVNGpMdkJLSEhzQzlMM09hOUpXNmZ5cUtlVkpTa1BpKzVHNkRrR3NTOGp4QWc9PQo="
-    },
-    "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.104.0/GrokX_0.104.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUYxMWxnY2FaM3JUZzY3WTNld29yLy9XZmloUDRUSHVxU3lkdHZUSkR5YXV5b2U0NHdnaVRxSXY3bFdXR0NYSFZKcVBUaWVmZnprZVBWd2wxZENQU0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NzM4CWZpbGU6R3Jva1hfMC4xMDQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMDQuMAppdUFKcnlyRTVpNHUvTzJVbFEvYmZSakRwUGZxM2RWUm43Uk9TeTVVZGZsVDd0d1lPNGZCUzhFOEowWjJNdjdWTzRpL1haRWNNYlRhNjYyVGRqLzhCQT09Cg=="
-    },
-    "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.104.0/GrokX_0.104.0_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYU5pczNZcTFGazlzL2RBd3dqa2hOQytkeG93MGRKMjdST2lseGhoL05oOUsvZnV5V0FDQlA5SThJeS9HTVFkdVk0TWQ2Qm5ScWpmdXBWcHltMkdhanc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3ODkwCWZpbGU6R3Jva1hfMC4xMDQuMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwNC4wCnUydzkrT1RVeGpaYWw1L2doazdCRXN2TFl6OUF3RllPSDBYdjF5S3BURVpXR3kvVm9QbzRHS0dQYmsxTUgwR2VneDZpc0prK1BmVDBpTmhIUHpCUENnPT0K"
-    }
-  }
+  "site": "https://grokx.bel.org.cn"
 }
