@@ -1,30 +1,30 @@
 {
-  "version": "0.102.0",
+  "version": "0.102.1",
   "date": "2026-11-29",
   "notes": {
-    "zh-CN": "桌面端新增会话搜索。在「对话」侧栏输入关键词，即可跨项目查找会话标题、项目名和历史消息。结果按最近更新排序，正文命中时显示片段。按回车打开首条结果，按 Esc 清除搜索。 macOS 安装包使用开发签名，未公证。Windows 安装包未使用 Authenticode 签名。Android APK 使用调试签名。iOS IPA 使用开发签名，仅可安装到团队已注册的设备。",
-    "en": "This release adds session search to the desktop Chats sidebar. Search across projects by session title, project name, or message text. Results show the most recently updated sessions first and include a snippet for message matches. Press Enter to open the first result or Esc to clear the search. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The iOS IPA is development-signed and installs only on registered team devices."
+    "zh-CN": "修正欢迎页工具栏换行、空用量占位和发送按钮的禁用样式，并明确英文输入和翻译提示。Android 为调试签名，iOS 为开发签名且仅支持已注册设备。",
+    "en": "Fixed the welcome composer layout, hid the empty usage indicator, and clarified the English input hints and disabled Send state. The Android APK is debug-signed. The development-signed iOS IPA requires a registered device."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.102.0/GrokX_0.102.0_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.102.0/GrokX_0.102.0_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.102.0/GrokX_0.102.0_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.102.0/GrokX-mobile-0.102.0.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.102.0/GrokX-mobile-0.102.0-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.102.1/GrokX_0.102.1_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.102.1/GrokX_0.102.1_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.102.1/GrokX_0.102.1_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.102.1/GrokX-mobile-0.102.1.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.102.1/GrokX-mobile-0.102.1-debug.apk"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {
     "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.102.0/GrokX_0.102.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUkzajRZSkdxUEI5SGx1aWl4QW94S1VmYlUwSE5Fb3F4djRFdEg5dDhFdTZTTjAzQzJyNHpEU2IrTGM1VTJNYXpCQjRWOVBCcHZ1NXBqbEtrYitDUkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyNTg4CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTAyLjAKVUc3a1F3SmRGNHYzQVpPK0hXT2pOWU1TV2RRMFQveHhncnhNVjVxL2NtNVpyb3ZsNytucUROOGdvbTZGSVR3VGFUTlBpZG93QUJCeUZMNDJtb2RjQ3c9PQo="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.102.1/GrokX_0.102.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUVoZkEvbUFkQkRsZUF6WUIrNXNoZkg5dVRhSjRtQ3FZN2xDUkpqUUZUQlJ2Zm9nMlVLTGJ3NXJXMkJzK3hEUVRrL0hNQXdhdjhhd1BLRzhrV2hPb3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI1OTA4CWZpbGU6R3Jva1hfMC4xMDIuMV91bml2ZXJzYWwuYXBwLnRhci5negl2ZXJzaW9uOjAuMTAyLjEKNC8xb3ViNk5BYTNBZDk2eHF5czNTekJnSTRKYWZ0VEhFc25yOEttRFFkZElrY3Q4VHc0R2hZUmYzc2dESEsxYS9YNmF2VUwzVE5xL3cyR0hFRG55QVE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.102.0/GrokX_0.102.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUttc0J1MkhSMVR5emw2MkhCNE9nZTJVRFhkQm5VQzR3ZVFEVDhGTTNRZzNaM2MzSzVhb0pjd0pjQytyd0VId2tjbmJzVWMxSi9kb05XQWRMaUo1N1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyNTc0CWZpbGU6R3Jva1hfMC4xMDIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMDIuMApPQ085ZmtvME5LemViczA2eHNaMVcwWExxOXpEK3RwdWxpTW5sR0VqeUw2Nk1ncmZZTDRLVlJqM2ttUFlyT1ZycHl6Qm1BbVJIUzlERFQxTVRPSS9BZz09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.102.1/GrokX_0.102.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUQrRENGb1d0eU1vL1Zid1FsR1VZUWhKWDB5dWJQMlR4dm5TdjlXd1ZLT003bTlvRTZZbGhVQ0NGR0x6TnB6SElMcU1XNDZPY1FKbURMb09yZlR2RmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI1OTA5CWZpbGU6R3Jva1hfMC4xMDIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMDIuMQphU3VEY0dTVXFUd09YM1hTR25PaVFYcWpRWDkyUDZMd0p5akMxQzh4VnNRMHdDMktvMy9JVGlidUJLWWs1OFE1c3NwT3NlL1ZLRVAwZkY1Q2cxU2FBZz09Cg=="
     },
     "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.102.0/GrokX_0.102.0_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYURYNVhaUFR2U25JSmV4WkNrUVYrK0Z1L3VaUzJuV1ZBSVBLQ2h3RVFHcUF6MzBVU0k4RC91YVZqbWxHWjFjaUN4THJxeHhSck15T0poNEVRVHhJUVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTIyNzE5CWZpbGU6R3Jva1hfMC4xMDIuMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwMi4wCmZYM3RYODl0RU9lS2R3VXFiUjZCRFVYY1dwdUJFNTRFaU12MktUMTVZR2hJUXovajlGL3VvSmRlU2M2ZTE5MUNvNEF1Lys1eXZsdHMvSUthMDRFZEFnPT0K"
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.102.1/GrokX_0.102.1_arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMXpLYVZ2bGhkYUhyR0YvZGpvQVczRytCU2h1KzJ0VGZBVkFyb2NqQ0xSVDNkNzhRSG45cEdBV2dKYXhDZDBmSG94dENsdW5naXdtQlVuRWEzV0ZoSzE5VVJZS0tDNmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI1OTA5CWZpbGU6R3Jva1hfMC4xMDIuMV9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwMi4xCkJubVpHOXVQQnFkTFJMSHE0Ulhib1B4VU54V3pXa2NVb25MbjNZUit4eTJHYjE2Q2NZTjZXakNmeE1xeTlhazZLRjNBaGtUUlFKMmwrS0QwZWU2aUJRPT0K"
     }
   }
 }
