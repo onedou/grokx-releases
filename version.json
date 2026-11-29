@@ -1,16 +1,16 @@
 {
-  "version": "0.105.0",
+  "version": "0.106.0",
   "date": "2026-11-29",
   "notes": {
-    "zh-CN": "桌面自动更新更换了签名密钥。请从官方发布页下载对应的 macOS 或 Windows 安装包，手动覆盖安装一次。安装后可用一键更新接收后续版本。 内置 GrokX Agent 可在工作目录中浏览目录和搜索文本，并在同一轮中连续执行多步工具调用。修复会话用时浮层右侧的多余空隙。Android APK 使用调试签名，证书与公开版 0.104.0 不同，无法覆盖安装。iOS IPA 使用开发签名，仅支持团队已注册的设备。",
-    "en": "Desktop updates use a new signing key. Download the macOS or Windows installer from the official release page and install it over your current version once. Later releases can be installed through in-app updates. The built-in GrokX agent can browse directories and search text within the working directory, and run multiple tool steps in a single turn. Fixed extra space on the right of the time-per-turn popover. The Android APK uses a different debug certificate from the public 0.104.0 build and cannot update it in place. The development-signed iOS IPA installs only on registered team devices."
+    "zh-CN": "内置 GrokX Agent 支持视觉模型图片输入：修复第三方模型（如 DeepSeek Flash）视觉能力误判，打通 chat_completions、messages 与 responses 三种接口协议的图片编码、对话落盘与上下文摘要。Android APK 为调试签名，iOS IPA 为开发签名（仅限团队已注册设备）。",
+    "en": "The built-in GrokX agent now supports image input on vision-capable provider models (such as DeepSeek Flash), fixing vision capability detection and adding image encoding across chat_completions, messages, and responses backends along with transcript and compaction support. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX_0.105.0_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX_0.105.0_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX_0.105.0_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX-mobile-0.105.0.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.105.0/GrokX-mobile-0.105.0-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.106.0/GrokX_0.106.0_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.106.0/GrokX_0.106.0_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.106.0/GrokX_0.106.0_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.106.0/GrokX-mobile-0.106.0.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.106.0/GrokX-mobile-0.106.0-debug.apk"
   },
   "site": "https://grokx.bel.org.cn"
 }
