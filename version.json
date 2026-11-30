@@ -1,16 +1,16 @@
 {
-  "version": "0.107.4",
+  "version": "0.107.5",
   "date": "2026-11-30",
   "notes": {
-    "zh-CN": "Anthropic Messages 基址缺少 /v1 时自动补上，请求会去掉模型名里的 [1m]。截图改为拖选后按回车或双击选区确认，选区可以重画。首页引导按钮使用短标签，默认账号显示为「主账号」。Android APK 为调试签名，iOS IPA 为开发签名，仅可安装到团队已注册设备。",
-    "en": "Anthropic Messages bases that omit /v1 now get that suffix, and a [1m] suffix is removed from the model name on the request. Screenshots are captured after Enter or a double-click confirms the dragged region, and the region can be redrawn. The home steer button uses a short label, and the default account is labeled Primary. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
+    "zh-CN": "修复 Kimi Harness 后台任务与审批同步问题：全部自动批准模式下同步切换 Kimi 为 yolo 模式，避免后台审批产生「未收到最终状态」孤立工具卡片，并在 Kimi 后台转向或排队提前返回时自动通过 wire.jsonl 同步完整工具状态与回复。Windows 安装包未签名，Android APK 为调试签名，iOS IPA 为开发签名，仅可安装到团队已注册设备。",
+    "en": "Fixed Kimi harness background-task and approval sync issues: Auto-approve all now switches Kimi ACP to yolo mode, idle approval prompts no longer leave orphaned 'Final status unavailable' tool cards, and turns ended early by background task steering or queueing now stream their real tool results and replies from Kimi's wire.jsonl. Windows installers are unsigned, the Android APK is debug-signed, and the development-signed iOS IPA installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX_0.107.4_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX_0.107.4_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX_0.107.4_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX-mobile-0.107.4.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX-mobile-0.107.4-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.107.5/GrokX_0.107.5_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.107.5/GrokX_0.107.5_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.107.5/GrokX_0.107.5_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.107.5/GrokX-mobile-0.107.5.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.107.5/GrokX-mobile-0.107.5-debug.apk"
   },
   "site": "https://grokx.bel.org.cn"
 }
