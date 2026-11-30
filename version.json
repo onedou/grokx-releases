@@ -1,16 +1,16 @@
 {
-  "version": "0.108.2",
+  "version": "0.109.0",
   "date": "2026-11-30",
   "notes": {
-    "zh-CN": "调整输入框截图按钮为拆分交互：直接点击截图按钮即可立即截图（按已选设置决定是否隐藏窗口），仅点击按钮右侧向下的下拉箭头才展开菜单并勾选或取消「隐藏 GrokX 窗口」。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。",
-    "en": "Updated the composer screenshot control to a split button: click the screenshot button directly to capture immediately using the saved hide-window setting, and click the downward arrow beside it to open the menu and toggle Hide GrokX window. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
+    "zh-CN": "内置 GrokX Agent 可以查看会话仓库的状态、提交并推送，不会强行推送。截图选区可以拖动移动，也可以拖动边缘或角点调整大小。Qoder 按每个模型描述里的 Vision 标签判断能否发送图片。第三方模型横幅不再显示「不统计用量」。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。",
+    "en": "The built-in GrokX Agent can show status, commit, and push the session's repositories, and it never force-pushes. A screenshot selection can be dragged to move it, or dragged from an edge or corner to resize it. Qoder treats a model as able to receive images when its description includes the Vision tag. The third-party model banner no longer says usage is not tracked. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.108.2/GrokX_0.108.2_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.108.2/GrokX_0.108.2_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.108.2/GrokX_0.108.2_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.108.2/GrokX-mobile-0.108.2.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.108.2/GrokX-mobile-0.108.2-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.109.0/GrokX_0.109.0_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.109.0/GrokX_0.109.0_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.109.0/GrokX_0.109.0_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.109.0/GrokX-mobile-0.109.0.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.109.0/GrokX-mobile-0.109.0-debug.apk"
   },
   "site": "https://grokx.bel.org.cn"
 }
