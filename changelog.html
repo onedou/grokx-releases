@@ -48,8 +48,18 @@
     <p data-en="See what changed in each public release of GrokX, from newest to oldest.">从新到旧查看 GrokX 各公开版本的改动和安装包。</p>
   </header>
   <ol class="releases">
+    <li id="v0.108.0">
+      <div class="release-version"><h2>v0.108.0</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <p data-en="Added the Qoder CLI agent. Choose Qoder in the composer, Bots, scheduled tasks, and Feishu. It starts with qodercli --acp, and QODER_BIN can set the binary path. Install with curl -fsSL https://qoder.com/install | bash, or irm https://qoder.com/install.ps1 | iex on Windows, then type /login in the terminal. The screenshot button is now a menu: drag to capture, or check Hide the GrokX window (the choice is remembered; Option-click still captures immediately and hides the window first). The pointer stays visible while selecting, and the saved image still has no cursor. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices.">新增 Qoder CLI Agent：可在输入框、Bot、定时任务和飞书中选择 Qoder，通过 qodercli --acp 启动，可用 QODER_BIN 指定路径。安装命令为 curl -fsSL https://qoder.com/install | bash，Windows 为 irm https://qoder.com/install.ps1 | iex，登录在终端输入 /login。截图按钮改为菜单：可框选截图，或勾选「隐藏 GrokX 窗口」（记住选项；按住 Option 点击仍立即截图并先隐藏窗口）。选区时保留鼠标指针，成片仍不含光标。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。</p>
+      <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.108.0"><span data-en="Installers">安装包</span> <span class="sr-only">v0.108.0</span><span aria-hidden="true">↗</span></a>
+    </li>
+    <li id="v0.107.5">
+      <div class="release-version"><h2>v0.107.5</h2></div>
+      <p data-en="Fixed Kimi harness background-task and approval sync issues: Auto-approve all now switches Kimi ACP to yolo mode, idle approval prompts no longer leave orphaned 'Final status unavailable' tool cards, and turns ended early by background task steering or queueing now stream their real tool results and replies from Kimi's wire.jsonl. Windows installers are unsigned, the Android APK is debug-signed, and the development-signed iOS IPA installs only on registered team devices.">修复 Kimi Harness 后台任务与审批同步问题：全部自动批准模式下同步切换 Kimi 为 yolo 模式，避免后台审批产生「未收到最终状态」孤立工具卡片，并在 Kimi 后台转向或排队提前返回时自动通过 wire.jsonl 同步完整工具状态与回复。Windows 安装包未签名，Android APK 为调试签名，iOS IPA 为开发签名，仅可安装到团队已注册设备。</p>
+      <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.107.5"><span data-en="Installers">安装包</span> <span class="sr-only">v0.107.5</span><span aria-hidden="true">↗</span></a>
+    </li>
     <li id="v0.107.4">
-      <div class="release-version"><h2>v0.107.4</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <div class="release-version"><h2>v0.107.4</h2></div>
       <p data-en="Anthropic Messages bases that omit /v1 now get that suffix, and a [1m] suffix is removed from the model name on the request. Screenshots are captured after Enter or a double-click confirms the dragged region, and the region can be redrawn. The home steer button uses a short label, and the default account is labeled Primary. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices.">Anthropic Messages 基址缺少 /v1 时自动补上，请求会去掉模型名里的 [1m]。截图改为拖选后按回车或双击选区确认，选区可以重画。首页引导按钮使用短标签，默认账号显示为「主账号」。Android APK 为调试签名，iOS IPA 为开发签名，仅可安装到团队已注册设备。</p>
       <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.107.4"><span data-en="Installers">安装包</span> <span class="sr-only">v0.107.4</span><span aria-hidden="true">↗</span></a>
     </li>

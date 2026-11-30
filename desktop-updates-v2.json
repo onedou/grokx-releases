@@ -1,30 +1,30 @@
 {
-  "version": "0.107.4",
+  "version": "0.108.0",
   "date": "2026-11-30",
   "notes": {
-    "zh-CN": "Anthropic Messages 基址缺少 /v1 时自动补上，请求会去掉模型名里的 [1m]。截图改为拖选后按回车或双击选区确认，选区可以重画。首页引导按钮使用短标签，默认账号显示为「主账号」。Android APK 为调试签名，iOS IPA 为开发签名，仅可安装到团队已注册设备。",
-    "en": "Anthropic Messages bases that omit /v1 now get that suffix, and a [1m] suffix is removed from the model name on the request. Screenshots are captured after Enter or a double-click confirms the dragged region, and the region can be redrawn. The home steer button uses a short label, and the default account is labeled Primary. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
+    "zh-CN": "新增 Qoder CLI Agent：可在输入框、Bot、定时任务和飞书中选择 Qoder，通过 qodercli --acp 启动，可用 QODER_BIN 指定路径。安装命令为 curl -fsSL https://qoder.com/install | bash，Windows 为 irm https://qoder.com/install.ps1 | iex，登录在终端输入 /login。截图按钮改为菜单：可框选截图，或勾选「隐藏 GrokX 窗口」（记住选项；按住 Option 点击仍立即截图并先隐藏窗口）。选区时保留鼠标指针，成片仍不含光标。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册设备。",
+    "en": "Added the Qoder CLI agent. Choose Qoder in the composer, Bots, scheduled tasks, and Feishu. It starts with qodercli --acp, and QODER_BIN can set the binary path. Install with curl -fsSL https://qoder.com/install | bash, or irm https://qoder.com/install.ps1 | iex on Windows, then type /login in the terminal. The screenshot button is now a menu: drag to capture, or check Hide the GrokX window (the choice is remembered; Option-click still captures immediately and hides the window first). The pointer stays visible while selecting, and the saved image still has no cursor. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX_0.107.4_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX_0.107.4_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX_0.107.4_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX-mobile-0.107.4.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX-mobile-0.107.4-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.108.0/GrokX_0.108.0_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.108.0/GrokX_0.108.0_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.108.0/GrokX_0.108.0_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.108.0/GrokX-mobile-0.108.0.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.108.0/GrokX-mobile-0.108.0-debug.apk"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {
     "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX_0.107.4_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU2QxVE9qZVFzcHFqcUtGanJLN0dHM01UQSt2Y3BrNGEzTC9DUlo1ZHh4ZFdLT3NHcVJJa3N5cVU3dXR5VkI3UW9GSmI4TCs4Uld4UHliM0RuaC8vbWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAzNjk3CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTA3LjQKM1dQRjVONGVuLzJzYk9IM2RmNGVTRUFXZUtXTldoZVN2Q0VzTm1vVnlhdE9scUJ1eUZFd0JiZFJKUWdubk5XK0x1MVdub09uTFJZR3dYT1hwUDdkREE9PQo="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.108.0/GrokX_0.108.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU1k3Y2dTSFRINEorN3lCU1hsREZyUkEweVR6M2pUQVN0RGFnWkRkZE1uS25WRVhyZmRkeVJ3akQ1WlpiV1E3YndLczQwOGRiaVZlYkZpUmRpcDFHM1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE3NDgwCWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTA4LjAKU054TE1lVjVFMFVlaktNZ1psdERqUVY5YVFsRDMvcTBRbEhEYWZhMEpTTzVZV3Nib0o4cCt2eXFtMTBsODVzTGo2ODdzNzNic0lzOUlTK1dJQ0RuQkE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX_0.107.4_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU1FMVktwYzNjSHlDVWt5OVh5YlVIY2NDVzFEZERYdzE2NGlPemZRYitTQzFyWUFnVWVVeFNac3NIT2pTS3ZXU3h6d2hUcVRhSzV5N3hRdFdCWllTNHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAzNDU1CWZpbGU6R3Jva1hfMC4xMDcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMDcuNAo0UzlGWS9nampucWdnc29Da0t0MzNaRGxicWNucDVReTdpMnMzYmV5SnVEQ2tiTjdWdldWaUtTbk90V01IZGNCQ3N0TWNValVVOW40ai84M0haSXNBZz09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.108.0/GrokX_0.108.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU1FiMGdHOUF1Y3dwa050MUlmUGxIcEZuT3pQcXZUT1BIdjJxU0hyQjJDZk5ZRVpmS1FMcngxR1paSGxSSHFMdTVwQktnSDJQRnl0Z1loMjZKZDd0YXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE3ODM2CWZpbGU6R3Jva1hfMC4xMDguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMDguMAp0NXE2WUQzeWh2WXk5VVdNazFDbEE2OCtwQUdBYTBLelU2SkY4dzZ2OUxPUGxrYktMOFI1cXMxamg5MjBxWURPWTZPcjA4MW9xMnFTdUlsb2ltV3NEQT09Cg=="
     },
     "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.107.4/GrokX_0.107.4_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU1Q1K2FzcG81NWo5OU5PUWw3b2R3ZFIrdkk3OG1WVUdTSGtnajVmY1ZIZHFxb2h3QTRWMkZHcXhqWTVVV2U1WVZLNFVVRTlQUkQzaHhmcnY5V3JjR2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAzNjIyCWZpbGU6R3Jva1hfMC4xMDcuNF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwNy40CjdWQ1JXZkhvZ2VGYldCQmgxSnNZMVlUZ1VnWERkYm1wTUlaUC9uVlNFM01DZWdCOGxPR0M4VzJoL0VGbVc5cE0zOWVTRjVRTDRUazBPYXR6RFhENENRPT0K"
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.108.0/GrokX_0.108.0_arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU1k1WUFxaFZQcDdUU3dUdldtb0I3V0VoeXVDQ2V3SFdmTnBPamlVODdOMW5rNWtqQXJ1cEFsTlM2elpZYnBhSzFWNGdXd01oSzNmZENGeHI3dWNQdmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE3OTYxCWZpbGU6R3Jva1hfMC4xMDguMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwOC4wCkpxcVBqOFR0UDJpMUdpZ1RTaDNtbmR2Wmh3V3V6aVFsL1p5VWw2R2JKQytVdXBOUzFPVW1kSXJXNkxkNUN3blR0aStraW40OENsV1QxRDVhOGh6UUJ3PT0K"
     }
   }
 }
