@@ -1,16 +1,16 @@
 {
-  "version": "0.112.2",
+  "version": "0.113.0",
   "date": "2026-12-03",
   "notes": {
-    "zh-CN": "新增桌面端全局及应用内截图快捷键（macOS 为 ⌥⌘X，Windows 为 Ctrl+Alt+X），避开系统、钉钉、微信、飞书及 QQ 的默认截图快捷键，并在截图菜单与提示中展示。Windows 安装包未做 Authenticode 签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。",
-    "en": "Added a conflict-free global and in-app desktop screenshot shortcut (⌥⌘X on macOS, Ctrl+Alt+X on Windows) that avoids macOS/Windows system, DingTalk, WeChat, Feishu, and QQ capture hotkeys, and displayed it in the screenshot menu and tooltip. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
+    "zh-CN": "在对话界面中展示的命令旁（工具调用卡片、权限审批卡片及 Markdown 代码块）新增一键复制按钮，点击后可直接复制到剪贴板并展示「已复制」状态反馈。Windows 安装包未做 Authenticode 签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。",
+    "en": "Added a one-click copy button next to commands shown in the conversation UI (tool execution cards, permission approval cards, and Markdown code blocks) with clear \"Copied\" feedback. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.112.2/GrokX_0.112.2_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.112.2/GrokX_0.112.2_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.112.2/GrokX_0.112.2_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.112.2/GrokX-mobile-0.112.2.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.112.2/GrokX-mobile-0.112.2-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.113.0/GrokX_0.113.0_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.113.0/GrokX_0.113.0_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.113.0/GrokX_0.113.0_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.113.0/GrokX-mobile-0.113.0.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.113.0/GrokX-mobile-0.113.0-debug.apk"
   },
   "site": "https://grokx.bel.org.cn"
 }
