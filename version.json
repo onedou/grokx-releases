@@ -1,16 +1,16 @@
 {
-  "version": "0.112.0",
+  "version": "0.112.1",
   "date": "2026-12-03",
   "notes": {
-    "zh-CN": "参考钉钉截图工具完善桌面截图体验：新增选区悬浮工具栏与次级属性栏，支持矩形、椭圆、箭头、画笔、马赛克、文字标注（支持中文输入法与颜色/粗细切换）、撤回、固定到桌面置顶悬浮窗（支持拖拽/滚轮缩放/复制/保存）、下载另存为、分享以及取消与确认。Windows 安装包未做 Authenticode 签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。",
-    "en": "Enhanced the desktop screenshot tool with a DingTalk-inspired floating toolbar: rectangle, ellipse, arrow, brush, mosaic, and IME-ready text annotations with stroke/color controls, undo, always-on-top desktop pinning (draggable, zoomable, copy/save), save dialog download, native sharing, cancel, and confirm. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
+    "zh-CN": "桌面端确认截图时同步将最终图像（含标注）写入系统剪贴板，macOS 写入 PNG 与 TIFF 格式，Windows 写入原生 CF_DIB 位图，确认后即可在任意应用直接粘贴，同时保留自动附加到输入框的原有行为。Windows 安装包未做 Authenticode 签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。",
+    "en": "Confirming a desktop screenshot now also copies the final annotated image to the system clipboard (PNG + TIFF on macOS, native CF_DIB on Windows) for immediate pasting anywhere, while keeping automatic composer attachment intact. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.112.0/GrokX_0.112.0_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.112.0/GrokX_0.112.0_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.112.0/GrokX_0.112.0_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.112.0/GrokX-mobile-0.112.0.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.112.0/GrokX-mobile-0.112.0-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.112.1/GrokX_0.112.1_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.112.1/GrokX_0.112.1_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.112.1/GrokX_0.112.1_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.112.1/GrokX-mobile-0.112.1.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.112.1/GrokX-mobile-0.112.1-debug.apk"
   },
   "site": "https://grokx.bel.org.cn"
 }
