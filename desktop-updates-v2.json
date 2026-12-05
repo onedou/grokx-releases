@@ -1,30 +1,30 @@
 {
-  "version": "0.116.0",
+  "version": "0.116.1",
   "date": "2026-12-05",
   "notes": {
-    "zh-CN": "新增侧栏「Git」页签（源代码管理面板）：列出当前项目文件夹的改动（新增、修改、删除、重命名、冲突），点击可查看逐行差异，也能直接编辑文件并保存；提交信息需手动输入，点「提交」才会提交，编辑和保存都不会自动提交，提交范围限于当前项目文件夹。macOS App 为开发签名、未公证。Windows 安装包没有 Authenticode 签名。Android APK 使用调试签名。iOS IPA 使用开发签名，可安装在团队已注册设备上。",
-    "en": "Added a Git tab to the sidebar, a Source Control panel that lists the changes in the current project folder (added, modified, deleted, renamed, conflicted), shows a line-by-line diff on click, and lets you edit and save files in place. The commit message is typed by hand and nothing is committed until you press Commit; editing and saving never commit on their own, and a commit only covers the current project folder. The macOS app is development-signed and unnotarized. Windows installers have no Authenticode signature. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices."
+    "zh-CN": "调整 Git 源代码管理面板与文件差异视图布局：将 Git 入口与面板移至侧栏每个项目行内（在对应项目下方直接展开），一眼确认当前查看的是哪个项目的 Git；点击变更文件后在右侧主区域展示文件差异与就地编辑器，默认提供并排对比（含双栏行号、行内词级高亮与空白斜纹对齐）并可切换单栏模式。macOS App 为开发签名、未公证。Windows 安装包没有 Authenticode 签名。Android APK 使用调试签名。iOS IPA 使用开发签名，可安装在团队已注册设备上。",
+    "en": "Redesigned the Git Source Control and diff layout: moved the Git toggle and inline panel onto each project row in the sidebar so it is immediately clear which project you are inspecting, and opened file diffs and the in-place editor in the right main area with a side-by-side split view (line numbers, inline word highlights, hatched empty rows) plus a unified toggle. The macOS app is development-signed and unnotarized. Windows installers have no Authenticode signature. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.116.0/GrokX_0.116.0_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.116.0/GrokX_0.116.0_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.116.0/GrokX_0.116.0_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.116.0/GrokX-mobile-0.116.0.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.116.0/GrokX-mobile-0.116.0-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX_0.116.1_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX_0.116.1_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX_0.116.1_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX-mobile-0.116.1.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX-mobile-0.116.1-debug.apk"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {
     "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.116.0/GrokX_0.116.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU2NFaTJrc1hiS0RVQ2M2T2p5UWNRUDA2ZlJ1WFloNzRCa1FLbW1pYjMycVdIYlNJWCt2eWM5Nm1WOXRJbWZ6S08xRmFxbkFyaUIyYlVkbGJQKzNMb3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc1MzMwCWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTE2LjAKM2pTbUdha2dublg4VGZ2ZGp2OUMydHpnSWVxYXhxb0JUNFI4b2taQm1CTndCdk45eldSUlVVNGhXaHFYTXRWS1VvQndacThYVzdnZnJDOUlZd3luREE9PQo="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX_0.116.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU2ZmQmRnUUg1SStuRlh6cE8vRzBLcHNOZ2Q0eTVxOTVDWGJCcGFEeXAvNGgvdWxoZDc4TUNibXdGblpjMi9yQjFNODBZR2ZWa0RGSWpBN1JOWkRFUWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc5OTcyCWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTE2LjEKbzlkTWdrZ09SaEtjc2lmeGRKci92bVVKN2tBcUlhWnpXc2VpQ1BJaWI3QnRVT1NKNm9hTDd6ZWpBZE53VENzdEROaTcraTd2N2t0NEhlaEx2SXlJQnc9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.116.0/GrokX_0.116.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU1N1OVdvM2pwZy8yV29uMVhKQ0tVbHVHRjkyR0hDTC9jdDhISGV1L1haeCs2bzd4cUViTzFOb2VqQkU1WXQ3aTRTSEgwTUNoZmxsYWErY3kyc1NjaWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc2MzIzCWZpbGU6R3Jva1hfMC4xMTYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTYuMApncDI0LzhiZ0Mxb3doUTRDMDRxeU1YV1J1NUxycU5qQ1lwNXozcjR4cWlxRStQcUVMTUd1Y2N2cmt6M2JJUkI0QVRnMlRBcExnSGFudTJRTE5DMHBEdz09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX_0.116.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU1QzVHpGVDVqNzZEZGpNTmdGSTgyeUNzU2E0eEVlYXpCRGdmRS80ZHd2V2FmbmZUNHBNT0FaTDNHOENnZkF4ODF3SFF2WjFsUWVnOG9sa1ZPdkcxWWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwMTM4CWZpbGU6R3Jva1hfMC4xMTYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMTYuMQowM2pEbWZwNTBRTEZseE9NeDNCNllqNWJ1UGZBQWQvZER6VHNKK21JTkhlMytFdkNLV0lBalZQQkUxM1RMTXB3VVNOeWlVOUY4ZWtMblJKNjhBQmlBZz09Cg=="
     },
     "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.116.0/GrokX_0.116.0_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU1FZKzRoR04yQnNYMnJEMDhkbFIxSlQ0MjQvRHpSL0phUzM1dk1QL0hEcU5DK2o0cDYvS0pUMGNxUXk5d0dTODlsWHRRcWRzaTNPRXRSc1U4MU9LcGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc2Mzk4CWZpbGU6R3Jva1hfMC4xMTYuMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjExNi4wCk15WFR1d2h2WHJDNk45cFNVYjJaaFpnMGJkRCtpTHhUQkFPdTJHU1REUlo0YzJwQm1UWlp1bm1YbklkSklnVVArL0xpeldxakdWWXFDalBKWGFNRUNRPT0K"
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX_0.116.1_arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURkJhMjU3MkZCU1JjcmY3Q3J6Q3dDQ1I0aEZpeFY5RE1Ca0RZaTR2dVRZQmlCT0J4UFB6RWFpTUhoMG0xaEVJcG82RHhvc3VDelc4ZE5WMGE0OFgzU3paeVI4TUtaRFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwMjI5CWZpbGU6R3Jva1hfMC4xMTYuMV9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjExNi4xCkVyWnBidGd0cWMzcnU1QzFTR0hwSERUMHQrVHYyaTc0bjhwRyt5M3hka3RMMHRQeE1BaFdFWHo4Y0p5VTNVMHBZMisvenR3MnRkdm4renV4M2dFRUN3PT0K"
     }
   }
 }
