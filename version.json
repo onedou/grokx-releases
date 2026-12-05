@@ -1,16 +1,16 @@
 {
-  "version": "0.113.1",
+  "version": "0.113.2",
   "date": "2026-12-05",
   "notes": {
-    "zh-CN": "GrokX harness 内置 git 工具补齐 pull（--ff-only）、fetch、diff、log、branch 等基础指令；修复 macOS Retina 屏截图模糊问题（按物理像素原生抓取，输出上限提升至 3840px 并升级为 Lanczos3 缩放）；提升截图标注工具栏图标（macOS SF Symbols 像素对齐、Windows 抗锯齿 SDF 与 DPI 适配）及手绘收窄倒钩箭头的渲染清晰度。Windows 安装包未做 Authenticode 签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。",
-    "en": "Expanded the built-in GrokX harness git tool with pull (--ff-only), fetch, diff, log, and branch; fixed blurry macOS Retina screenshots by capturing native backing pixels with a 3840px cap and Lanczos3 downscaling; upgraded screenshot toolbar icons (pixel-aligned SF Symbols on macOS, anti-aliased DPI-aware SDF icons on Windows) and hand-drawn tapered barbed arrows. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
+    "zh-CN": "修复桌面端更新检测：同步更新签名清单 desktop-updates-v2.json，并在检查更新时新增 version.json 只读兜底（当 v2 清单不可达或版本落后时降级为手动下载提示，避免漏报新版本）；同步更新发版协作文档与架构说明。Windows 安装包未做 Authenticode 签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。",
+    "en": "Fixed desktop update detection by updating the signed desktop-updates-v2.json manifest and adding a read-only version.json fallback during update checks (falling back to a manual download prompt if the v2 manifest is unreachable or stale), and updated release and architecture docs to keep both manifests in sync. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.113.1/GrokX_0.113.1_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.113.1/GrokX_0.113.1_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.113.1/GrokX_0.113.1_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.113.1/GrokX-mobile-0.113.1.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.113.1/GrokX-mobile-0.113.1-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX_0.113.2_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX_0.113.2_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX_0.113.2_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX-mobile-0.113.2.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX-mobile-0.113.2-debug.apk"
   },
   "site": "https://grokx.bel.org.cn"
 }

@@ -48,8 +48,13 @@
     <p data-en="See what changed in each public release of GrokX, from newest to oldest.">从新到旧查看 GrokX 各公开版本的改动和安装包。</p>
   </header>
   <ol class="releases">
+    <li id="v0.113.2">
+      <div class="release-version"><h2>v0.113.2</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <p data-en="Fixed desktop update detection by updating the signed desktop-updates-v2.json manifest and adding a read-only version.json fallback during update checks (falling back to a manual download prompt if the v2 manifest is unreachable or stale), and updated release and architecture docs to keep both manifests in sync. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices.">修复桌面端更新检测：同步更新签名清单 desktop-updates-v2.json，并在检查更新时新增 version.json 只读兜底（当 v2 清单不可达或版本落后时降级为手动下载提示，避免漏报新版本）；同步更新发版协作文档与架构说明。Windows 安装包未做 Authenticode 签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。</p>
+      <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.113.2"><span data-en="Installers">安装包</span> <span class="sr-only">v0.113.2</span><span aria-hidden="true">↗</span></a>
+    </li>
     <li id="v0.111.0">
-      <div class="release-version"><h2>v0.111.0</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <div class="release-version"><h2>v0.111.0</h2></div>
       <p data-en="The built-in GrokX Agent can now list, search, and read files in configured additional project folders. The Windows update button stays available in the title bar when the sidebar is collapsed or Settings is open. SQLite state migration can resume after an interruption and validates the migrated data. Dropdowns stay visible outside their containers, and the collapsed Windows sidebar no longer leaves a gap. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices.">内置 GrokX Agent 现在可以列出、搜索和读取项目已配置的附加目录。Windows 更新按钮移到标题栏，侧栏折叠或打开设置时仍可使用。SQLite 状态迁移支持中断后继续并核对结果，修复了下拉菜单被容器裁剪以及 Windows 折叠侧栏留下空白的问题。Windows 安装包未做 Authenticode 签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。</p>
       <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.111.0"><span data-en="Installers">安装包</span> <span class="sr-only">v0.111.0</span><span aria-hidden="true">↗</span></a>
     </li>
