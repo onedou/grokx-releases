@@ -1,16 +1,16 @@
 {
-  "version": "0.115.0",
+  "version": "0.115.1",
   "date": "2026-12-05",
   "notes": {
-    "zh-CN": "macOS 输入框新增语音转文字：点击麦克风并授权后开始录音，再次点击即可在本机完成转写并插入当前草稿，支持错误提示、重试与撤销；音频不会上传。Windows 安装包没有 Authenticode 签名。Android APK 使用调试签名。iOS IPA 使用开发签名，可安装在团队已注册设备上。",
-    "en": "The macOS composer now supports voice-to-text: click the microphone, authorize access, and record; click again to transcribe on device and insert the text into the current draft, with error feedback, retry, and undo. Audio is not uploaded. Windows installers have no Authenticode signature. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices."
+    "zh-CN": "修复 macOS 麦克风授权：为启用 hardened runtime 的应用补齐音频输入 entitlement，点击语音输入时系统可正常请求麦克风权限。Windows 安装包没有 Authenticode 签名。Android APK 使用调试签名。iOS IPA 使用开发签名，可安装在团队已注册设备上。",
+    "en": "Fixed microphone authorization on macOS by adding the audio-input entitlement required by the hardened runtime, so starting voice input can trigger the system microphone permission prompt. Windows installers have no Authenticode signature. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.115.0/GrokX_0.115.0_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.115.0/GrokX_0.115.0_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.115.0/GrokX_0.115.0_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.115.0/GrokX-mobile-0.115.0.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.115.0/GrokX-mobile-0.115.0-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.115.1/GrokX_0.115.1_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.115.1/GrokX_0.115.1_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.115.1/GrokX_0.115.1_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.115.1/GrokX-mobile-0.115.1.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.115.1/GrokX-mobile-0.115.1-debug.apk"
   },
   "site": "https://grokx.bel.org.cn"
 }
