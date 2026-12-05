@@ -1,16 +1,16 @@
 {
-  "version": "0.113.2",
+  "version": "0.114.1",
   "date": "2026-12-05",
   "notes": {
-    "zh-CN": "修复桌面端更新检测：同步更新签名清单 desktop-updates-v2.json，并在检查更新时新增 version.json 只读兜底（当 v2 清单不可达或版本落后时降级为手动下载提示，避免漏报新版本）；同步更新发版协作文档与架构说明。Windows 安装包未做 Authenticode 签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。",
-    "en": "Fixed desktop update detection by updating the signed desktop-updates-v2.json manifest and adding a read-only version.json fallback during update checks (falling back to a manual download prompt if the v2 manifest is unreachable or stale), and updated release and architecture docs to keep both manifests in sync. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs only on registered team devices."
+    "zh-CN": "修复 Kimi 长任务回复完成后仍显示运行、随后断连的问题。跟踪后台回合时保留对应进程，避免空闲回收中断。Windows 安装包没有 Authenticode 签名。Android APK 使用调试签名。iOS IPA 使用开发签名，可安装在团队已注册设备上。",
+    "en": "Fixed Kimi long-running replies appearing active after completion and then disconnecting. GrokX keeps the Kimi process alive while tracking background turns. Windows installers have no Authenticode signature. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX_0.113.2_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX_0.113.2_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX_0.113.2_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX-mobile-0.113.2.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.113.2/GrokX-mobile-0.113.2-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.114.1/GrokX_0.114.1_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.114.1/GrokX_0.114.1_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.114.1/GrokX_0.114.1_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.114.1/GrokX-mobile-0.114.1.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.114.1/GrokX-mobile-0.114.1-debug.apk"
   },
   "site": "https://grokx.bel.org.cn"
 }
