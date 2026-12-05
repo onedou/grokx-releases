@@ -1,16 +1,16 @@
 {
-  "version": "0.116.1",
+  "version": "0.116.2",
   "date": "2026-12-05",
   "notes": {
-    "zh-CN": "调整 Git 源代码管理面板与文件差异视图布局：将 Git 入口与面板移至侧栏每个项目行内（在对应项目下方直接展开），一眼确认当前查看的是哪个项目的 Git；点击变更文件后在右侧主区域展示文件差异与就地编辑器，默认提供并排对比（含双栏行号、行内词级高亮与空白斜纹对齐）并可切换单栏模式。macOS App 为开发签名、未公证。Windows 安装包没有 Authenticode 签名。Android APK 使用调试签名。iOS IPA 使用开发签名，可安装在团队已注册设备上。",
-    "en": "Redesigned the Git Source Control and diff layout: moved the Git toggle and inline panel onto each project row in the sidebar so it is immediately clear which project you are inspecting, and opened file diffs and the in-place editor in the right main area with a side-by-side split view (line numbers, inline word highlights, hatched empty rows) plus a unified toggle. The macOS app is development-signed and unnotarized. Windows installers have no Authenticode signature. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices."
+    "zh-CN": "修复文件差异视图在部分文件下的排版错位与特殊路径预览问题：修复主区域默认居中导致短行文件宽度塌缩截断、全局样式名冲突导致并排视图空占位行高度异常与左右行号错位的问题；未跟踪新增文件改为全宽单栏展示，纯权限变更与空文件正确提示无文本差异，并支持含方括号等特殊字符的路径及重命名文件逐行对比。macOS App 为开发签名、未公证。Windows 安装包没有 Authenticode 签名。Android APK 使用调试签名。iOS IPA 使用开发签名，可安装在团队已注册设备上。",
+    "en": "Fixed diff view layout and path edge cases: prevented the right diff pane from collapsing horizontally on short files, isolated split-view placeholder rows from global empty-state styles so left and right line numbers stay aligned, displayed untracked files in a full-width single-column view, handled mode-only and empty files cleanly, and added literal pathspec and staged-rename diff support. The macOS app is development-signed and unnotarized. Windows installers have no Authenticode signature. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX_0.116.1_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX_0.116.1_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX_0.116.1_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX-mobile-0.116.1.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.116.1/GrokX-mobile-0.116.1-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.116.2/GrokX_0.116.2_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.116.2/GrokX_0.116.2_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.116.2/GrokX_0.116.2_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.116.2/GrokX-mobile-0.116.2.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.116.2/GrokX-mobile-0.116.2-debug.apk"
   },
   "site": "https://grokx.bel.org.cn"
 }
