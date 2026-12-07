@@ -48,8 +48,13 @@
     <p data-en="See what changed in each public release of GrokX, from newest to oldest.">从新到旧查看 GrokX 各公开版本的改动和安装包。</p>
   </header>
   <ol class="releases">
+    <li id="v0.124.0">
+      <div class="release-version"><h2>v0.124.0</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <p data-en="The built-in GrokX page tool can continue a very long line from a character column. Truncated output states how much was kept and the next line and column to read. The git tool adds restore, which discards unstaged changes in the listed paths (git restore --) without rewriting history or touching .git. The bash prompt states that the .git restriction is a policy, not a sandbox. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed (versionName 0.124.0 / versionCode 214). The development-signed iOS IPA requires a registered team device.">内置 GrokX 的 page 工具可以按字符列续读超长单行。输出被截断时会写明保留了多少，并给出下一次读取的行号和列号。git 工具新增 restore：按给定路径丢弃未暂存的工作区改动（git restore --），不改写历史，也不触碰 .git。bash 提示明确 .git 限制是策略而不是沙箱。macOS 为开发签名并且尚未公证。Windows 安装包未签名。Android APK 为调试签名（versionName 0.124.0 / versionCode 214）。iOS IPA 为开发签名，仅可安装到团队已注册的设备。</p>
+      <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.124.0"><span data-en="Installers">安装包</span> <span class="sr-only">v0.124.0</span><span aria-hidden="true">↗</span></a>
+    </li>
     <li id="v0.123.1">
-      <div class="release-version"><h2>v0.123.1</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <div class="release-version"><h2>v0.123.1</h2></div>
       <p data-en="GrokX retries a model request once after a brief disconnect before receiving text or reasoning, using the tool results already collected. Provider connection failures, timeouts, and interrupted responses have distinct messages. HTTP error codes are preserved when the error body is cut off. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA requires a registered team device.">修复内置 GrokX 在等待模型响应时遇到短暂断线便终止任务的问题。尚未收到文本或思考时，自动重试当前模型请求一次，沿用已完成的工具结果。 区分提供商连接失败、响应超时和响应中断。即使错误响应的正文中断，也会保留 HTTP 状态码。 macOS 为开发签名并且尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，仅可安装到团队已注册的设备。</p>
       <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.123.1"><span data-en="Installers">安装包</span> <span class="sr-only">v0.123.1</span><span aria-hidden="true">↗</span></a>
     </li>
