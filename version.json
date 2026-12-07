@@ -1,30 +1,30 @@
 {
-  "version": "0.120.0",
-  "date": "2026-12-06",
+  "version": "0.121.0",
+  "date": "2026-12-07",
   "notes": {
-    "zh-CN": "GrokX harness 新增 write 与 bash 工具，可新建或完整写入 UTF-8 文件，并执行带超时和取消的命令；支持加载项目 .grokx/tools JSON 自定义工具及调用用户 skills，统一参数校验、权限审批与项目目录隔离。输入框区域支持长按鼠标左键触发语音输入（macOS）：按住约 450ms 启动本机听写并实时预览，松开后填入识别文本，同时不影响点击聚焦、拖拽选区、双击/三击选词与修饰键操作。macOS App 为开发签名、未公证。Windows 安装包没有 Authenticode 签名。Android APK 使用调试签名（versionName 0.120.0 / versionCode 208）。iOS IPA 使用开发签名，可安装在团队已注册设备上。",
-    "en": "The GrokX harness adds write and bash tools for creating or replacing complete UTF-8 files and running commands with timeout and cancellation; project-defined JSON tools under .grokx/tools and user skills now share argument validation, permission checks, and project-directory isolation. Press and hold the primary mouse button in the macOS composer for ~450ms to start on-device dictation with live preview, then release to insert the transcript without disrupting normal clicks, selection, or modifier actions. The macOS app is development-signed and unnotarized. Windows installers have no Authenticode signature. The Android APK is debug-signed (versionName 0.120.0 / versionCode 208). The development-signed iOS IPA installs on registered team devices."
+    "zh-CN": "新增 HarmonyOS 第一版适配：原生 ArkTS 壳与 ArkWeb 容器复用 grokx harness 与桌面端界面代码；/release 默认不发布 HarmonyOS，本版不提供 HAP 安装包。桌面端与移动端功能与 0.120.0 一致（共用代码仅增加 HarmonyOS 能力开关，无行为变化）。macOS App 为开发签名、未公证。Windows 安装包没有 Authenticode 签名。Android APK 使用调试签名（versionName 0.121.0 / versionCode 209）。iOS IPA 使用开发签名，可安装在团队已注册设备上。",
+    "en": "Adds the first HarmonyOS version: a native ArkTS shell and ArkWeb container that reuse the grokx harness and the desktop UI code. /release does not publish HarmonyOS by default, so this version ships no HAP installer. Desktop and mobile behaviour is unchanged from 0.120.0 (shared code only gains a HarmonyOS capability switch). The macOS app is development-signed and unnotarized. Windows installers have no Authenticode signature. The Android APK is debug-signed (versionName 0.121.0 / versionCode 209). The development-signed iOS IPA installs on registered team devices."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.120.0/GrokX_0.120.0_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.120.0/GrokX_0.120.0_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.120.0/GrokX_0.120.0_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.120.0/GrokX-mobile-0.120.0.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.120.0/GrokX-mobile-0.120.0-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.121.0/GrokX_0.121.0_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.121.0/GrokX_0.121.0_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.121.0/GrokX_0.121.0_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.121.0/GrokX-mobile-0.121.0.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.121.0/GrokX-mobile-0.121.0-debug.apk"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {
     "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.120.0/GrokX_0.120.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0tiUjFTbVo5bnhhWjBXZ1pZQXBCT2xFbE9jMEFXRVpQYmF5ay9sUVM3QmpsVHVyV05xV0xrdVp3R2dsd1RTMldXZ0Q5amN1M1VmYXJ2Z0Z1YVFxMndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY1NDc0CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTIwLjAKemN2L1Y2VFVSU2dYT2dmZjNvU1hlc0RUcjFpMEtLT1QxR24zSVRqSU9zdExiRU95L2pqbkQzN0t0N3A2Z3BzYm9WcjgwZWFmWEFBek1vbFBBc2c5RHc9PQo="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.121.0/GrokX_0.121.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ01iYVMxMC9oeXk2dEtmckw0MldnaVNITkp6M09qVnVyamlpY1lSN0tCYS93Vm1hYkNURWx2eXJMVThXWnNCcGJvMmZuUWxjRXNRb1Rra2sxUE4yQWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAxMzk1CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTIxLjAKanNVU3BvSno4VWNxTDZpVjNtRlFqV241aCs2QWR1UEs0c0V2SEZOZERpaWlXQUQ0SjhobUVaQlhVZ0UrdkNhRzFHL0dDQUpaUHUyekVuUTdGME5aRHc9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.120.0/GrokX_0.120.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0M3a2t1Z00zQy9VYXNGM2ZONUJmZFpicEw5Q3pUcjZxTVZnVUxhdmdTNkQ0QmIwVUJaM0Q0Nmc5RVJ1OXRBcVJNYUVkRWxWdkh6TDlqUFdHTldhTEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY1NjEwCWZpbGU6R3Jva1hfMC4xMjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjAuMApvaGFTVGVqUnQxNUdhSm41UHNwT29vczdpRXF6QjU4bnhnSlUrM09OZWlQSUlCVmErbSt2VXhJdFFvVkw4T3VlOTBrZWlFdm5FcFlXOVR4b1JFMVNBUT09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.121.0/GrokX_0.121.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ09MWjJHeWRyQUZFZ3kwYlFjU0I4UWN6aExZenhXVkFHNTYyNFd5Ym01a1kvbW1VLytEdk9LWmU2Tm8wNHhHTERmdC9VWXlHSUNIeTduNU5WaHVjemdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAxNDY1CWZpbGU6R3Jva1hfMC4xMjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjEuMApuRGdkUm1YbXJDcG8rbVJsTHg2NlJRWEl1N3N3QkpCWlRaNlFWNXUxV3gyWkRvTlJ0alN2dUNuSDhJaHkyS0MzbGdvdFZFUHFZdXZQdEFPaHhxY01EZz09Cg=="
     },
     "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.120.0/GrokX_0.120.0_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ09KTG1sUFZucjFxMGlyb3BvOGVEYUZGVWpWNXdhSVg1WStGcENEemZBbEg1cmtISUJneGFPaG5PbFp4OHhWT01OYVJ2N3Q3MnJXcjFnMUdqNXNKeXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY1OTM0CWZpbGU6R3Jva1hfMC4xMjAuMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyMC4wClBIVGgzTUpzSC9xLzdDNytEeFdBaVVDOWNGVS8vdkU2U1VqOXI5N1N0T3BzY3VEUElmSkxENDRuUHJVdnBVRWcwMzZoQXpCcktCcEs5dkFJQUhkMUJBPT0K"
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.121.0/GrokX_0.121.0_arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0l0cXZHd1UvRWhUaFZ3MjN6VXpiTFdSaS9nbjZ3aGtXU3NpaXV6WlZiQlUrcy9VdWhzQnF0TU1ic0U3RzR2OUZ1bkdQTjg2OE94YkN1Zk5CdHQwM2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAxNTM0CWZpbGU6R3Jva1hfMC4xMjEuMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyMS4wCk45QXhhK2xFS01PVzAyYjlTaDBCRmQyV1JtTDNMT0J1bnE4ZE5KaHRVcVNUZ0Q4TkRBakt5Vnp2dFFjRkV5cFVueDh4MmpmYmd6aDlBUENKeWlwQkRBPT0K"
     }
   }
 }
