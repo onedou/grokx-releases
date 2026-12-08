@@ -48,8 +48,13 @@
     <p data-en="See what changed in each public release of GrokX, from newest to oldest.">从新到旧查看 GrokX 各公开版本的改动和安装包。</p>
   </header>
   <ol class="releases">
+    <li id="v0.126.0">
+      <div class="release-version"><h2>v0.126.0</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <p data-en="Settings has a new Audio section so composer dictation can use a chosen microphone. On Windows the list is the speech-recognition (SAPI) devices, which is separate from the Windows sound test (the WASAPI default input). The choice applies to the next dictation and does not change the system default input. A missing saved device falls back to the platform default. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed (CN=Android Debug, versionName 0.126.0 / versionCode 216). The development-signed iOS IPA requires a registered team device.">设置里新增音频区域，可以为输入框听写选择麦克风。Windows 下列出的是语音识别（SAPI）设备，和系统声音测试（WASAPI 默认输入）不是同一份列表。选中的设备只用于下一次听写，不改系统默认输入。找不到已保存的设备时回退到平台默认。macOS 为开发签名并且尚未公证。Windows 安装包未签名。Android APK 为调试签名（CN=Android Debug，versionName 0.126.0 / versionCode 216）。iOS IPA 为开发签名，只能安装到团队已注册的设备。</p>
+      <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.126.0"><span data-en="Installers">安装包</span> <span class="sr-only">v0.126.0</span><span aria-hidden="true">↗</span></a>
+    </li>
     <li id="v0.125.0">
-      <div class="release-version"><h2>v0.125.0</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <div class="release-version"><h2>v0.125.0</h2></div>
       <p data-en="After speech is recognized in the composer, an already configured cloud model corrects only the sentence that was just spoken. Reasoning stays off, faster models are preferred, and localhost or private-network providers are skipped. The raw transcript stays if the call is still running at 3 seconds, no cloud provider is available, recognition is empty, or the draft was edited or sent. There is no correcting status and no cancel button. The macOS app is development-signed and unnotarized. Windows installers are unsigned. The Android APK is debug-signed (CN=Android Debug, versionName 0.125.0 / versionCode 215). The development-signed iOS IPA requires a registered team device.">输入框语音识别结束后，用已经配置好的云端模型修正刚说出的那一句。推理关闭，优先更快的模型，本机和局域网地址不会被调用。3 秒内没有结果、没有可用的云端模型、识别为空，或者你已经改过字、发出去了，就保留原始识别文字。界面不显示「正在修正」，也没有取消按钮。macOS 为开发签名并且尚未公证。Windows 安装包未签名。Android APK 为调试签名（CN=Android Debug，versionName 0.125.0 / versionCode 215）。iOS IPA 为开发签名，只能安装到团队已注册的设备。</p>
       <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.125.0"><span data-en="Installers">安装包</span> <span class="sr-only">v0.125.0</span><span aria-hidden="true">↗</span></a>
     </li>
