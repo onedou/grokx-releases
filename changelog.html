@@ -49,8 +49,14 @@
   </header>
   <ol class="releases">
 
+    <li id="v0.127.4">
+      <div class="release-version"><h2>v0.127.4</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <p data-en="Fixed turns ending early when the built-in agent exhausted its output limit while reasoning. A step cut off before answering is now retried up to twice with a prompt to answer from the information already gathered, and that prompt is never saved to the transcript. The macOS app uses a development signature and has no notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices. The mobile build number is 221.">修复内置 Agent 在思考阶段耗尽输出上限后整轮对话中断的问题。被截断且尚未产出答案的步骤现在会自动重试，最多两次，并提示模型基于已收集的信息直接作答；重试提示不会写入对话记录。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，只能安装到团队已注册的设备。移动端构建号为 221。</p>
+      <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.127.4"><span data-en="Installers">安装包</span> <span class="sr-only">v0.127.4</span><span aria-hidden="true">↗</span></a>
+    </li>
+
     <li id="v0.127.3">
-      <div class="release-version"><h2>v0.127.3</h2><span class="latest" data-en="Latest">最新发布</span></div>
+      <div class="release-version"><h2>v0.127.3</h2></div>
       <p data-en="Fixed selection highlighting in Source Control diffs. Text selections are visible over changed lines in split and unified views. The macOS app uses a development signature and has no notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices. The mobile build number is 220.">修复源代码管理差异视图中选区被变更行底色盖住的问题。左右并排和统一视图均可清楚显示文字选区。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，只能安装到团队已注册的设备。移动端构建号为 220。</p>
       <a class="release-link" href="https://github.com/onedou/grokx-releases/releases/tag/v0.127.3"><span data-en="Installers">安装包</span> <span class="sr-only">v0.127.3</span><span aria-hidden="true">↗</span></a>
     </li>

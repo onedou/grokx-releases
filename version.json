@@ -1,30 +1,30 @@
 {
-  "version": "0.127.3",
-  "date": "2026-12-09",
+  "version": "0.127.4",
+  "date": "2026-12-10",
   "notes": {
-    "zh-CN": "修复源代码管理差异视图中选区被变更行底色盖住的问题。左右并排和统一视图均可清楚显示文字选区。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，只能安装到团队已注册的设备。移动端构建号为 220。",
-    "en": "Fixed selection highlighting in Source Control diffs. Text selections are visible over changed lines in split and unified views. The macOS app uses a development signature and has no notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices. The mobile build number is 220."
+    "zh-CN": "修复内置 Agent 在思考阶段耗尽输出上限后整轮对话中断的问题。被截断且尚未产出答案的步骤现在会自动重试，最多两次，并提示模型基于已收集的信息直接作答；重试提示不会写入对话记录。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，只能安装到团队已注册的设备。移动端构建号为 221。",
+    "en": "Fixed turns ending early when the built-in agent exhausted its output limit while reasoning. A step cut off before answering is now retried up to twice with a prompt to answer from the information already gathered, and that prompt is never saved to the transcript. The macOS app uses a development signature and has no notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices. The mobile build number is 221."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.127.3/GrokX_0.127.3_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.127.3/GrokX_0.127.3_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.127.3/GrokX_0.127.3_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.127.3/GrokX-mobile-0.127.3.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.127.3/GrokX-mobile-0.127.3-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX-mobile-0.127.4.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX-mobile-0.127.4-debug.apk"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {
     "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.127.3/GrokX_0.127.3_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0FtRWtuSzlIUnpTckdPdDJyc2YwSEdlc1BLd01NZjNUN3FxQXBkSVZKK002bHJRR013Q2lVSEk5WmE3YkRscGdNY0lmN2tTeEJjV3V0YzFWWnRGaFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg5ODExCWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTI3LjMKeVBiUGZSZzM5QWN6aXR3eXpRSC9LUzlndjFrQjM4dVk1UXBrTlVYYS9mK3FxeTB0OXk5ZjR2NS96clNTcHdpMkk5ZUJCRFFySEFYbmlPdFA4RTBjQ3c9PQo="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0ZmVm81S2FRZi8wcCtRMlhnOENHZk1BekkvWlF1aGFPQUc1MENlcUE5aXlPVW1VVGUrV2NHeFVsckZ0VVBkcFd6TmViUXl2VW0rbFpCanhrZDhWbUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1NjI1CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTI3LjQKb0JnTlBsa0dHVldibnVpNmhiK215Zjdob3I1S05HZk9Ic1NIWnF1eGpORnJueFFuUVRBZ2JaaVc5QU1XS01Fa3p6dFdDS1dyc0JYRHdLKzduRDFuRFE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.127.3/GrokX_0.127.3_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0tTSStBTEpZOEpHVUw1bFg4cjFCS3JaNTlJR2NqRks1N2lxOXk2eHVxUnZXNmlIMEF0QmtMcStFZW0wS2dGREZVN3RqSk1MMTFTUXhRUElmeURRU3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg5NjU2CWZpbGU6R3Jva1hfMC4xMjcuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjcuMwpMb01nRHBTeGlVcExZSzE0T1pwMXQ5bUlFSlFOM1cwUnFMck40bzJYWURibmgyYzFNa1B0M0s3SGl1UWhSOVI1OEorOGFmejNnejdHQXBRL3prL1FDUT09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0pVc1pUMmM4Vnh3SHVvY0RKaWlndXpBZnJ1cnVkWGpjeEErWnVDM2ZwZVFmczNnVFArdmFqZHk4dmNtOUh2bnlUK1V2YkYxM1drcFNpYURwRXUrdHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1OTU3CWZpbGU6R3Jva1hfMC4xMjcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjcuNApwMkhKS3hHRHgxNTlxTFJIQXEyUFRKdWJJMFc1ZzR6UGI0eHZuK3hURXpQRzZ2Mld6Q2pHbUV2SHFhNHhoTndYL1ZvQnNBSFVGTjVBRXUxTU9EMlBDQT09Cg=="
     },
     "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.127.3/GrokX_0.127.3_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0QyQ3dwVUx0M1VmdkxObTBiMmhSQ09COWMzekd5bFU3RG1RV1ltNVdVdklXZU9ncVFodDc0TGw1eFZsY0I2RWJLaUt0M1ZTTTBlbTlUK1ZESXlYTUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg5ODk0CWZpbGU6R3Jva1hfMC4xMjcuM19hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyNy4zCis4SFJKUVZOR2NSb1NsMHdNeVhmZ1hTQTg4UHJraXBGVDdYY3NyK3k4L2xTa2xZOTVJVytOeW4rVTJObUV0Z2t0MTBhdnhJaE55aWV4SllIOGRPSkJRPT0K"
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ015Kzh3NlpqUjdncW5XSEpqVDRnK1dvZXc0WE91and0V05rNkRuSGZ4dnVSMS9sOHJNR1JEY2ViYTJmZnFEZVYzUUZrcHExaW93b0RpZU5rM1ovcHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3MDQxCWZpbGU6R3Jva1hfMC4xMjcuNF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyNy40CmpyenBLTWx1TjVlZ3REWDhmMXc5T1NoL3NpTWhEVjEyamFFbkV0bG1lSmFzZW5XSXljekluWmVXSHFxemtDc3NpeEdoRC9pb2xFRk55ZkRnclJ5ZEFBPT0K"
     }
   }
 }
