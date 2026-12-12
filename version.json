@@ -2,15 +2,16 @@
   "version": "0.127.4",
   "date": "2026-12-10",
   "notes": {
-    "zh-CN": "修复内置 Agent 在思考阶段耗尽输出上限后整轮对话中断的问题。被截断且尚未产出答案的步骤现在会自动重试，最多两次，并提示模型基于已收集的信息直接作答；重试提示不会写入对话记录。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，只能安装到团队已注册的设备。移动端构建号为 221。",
-    "en": "Fixed turns ending early when the built-in agent exhausted its output limit while reasoning. A step cut off before answering is now retried up to twice with a prompt to answer from the information already gathered, and that prompt is never saved to the transcript. The macOS app uses a development signature and has no notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices. The mobile build number is 221."
+    "zh-CN": "修复内置 Agent 在思考阶段耗尽输出上限后整轮对话中断的问题。被截断且尚未产出答案的步骤现在会自动重试，最多两次，并提示模型基于已收集的信息直接作答；重试提示不会写入对话记录。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，只能安装到团队已注册的设备。HarmonyOS HAP 为开发者签名，需侧载安装。移动端构建号为 221。",
+    "en": "Fixed turns ending early when the built-in agent exhausted its output limit while reasoning. A step cut off before answering is now retried up to twice with a prompt to answer from the information already gathered, and that prompt is never saved to the transcript. The macOS app uses a development signature and has no notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices. The HarmonyOS HAP is developer-signed and must be sideloaded. The mobile build number is 221."
   },
   "downloads": {
     "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_universal.dmg",
     "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_x64-setup.exe",
     "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_arm64-setup.exe",
     "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX-mobile-0.127.4.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX-mobile-0.127.4-debug.apk"
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX-mobile-0.127.4-debug.apk",
+    "harmonyos": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX-ohos-0.127.4.hap"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {

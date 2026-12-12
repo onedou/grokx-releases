@@ -397,6 +397,7 @@ return notes.filter(note =&gt; note.title.toLowerCase().includes(needle));</code
       <li><a class="download" data-download-platform="windowsArm64"><strong>Windows ARM64</strong><span class="detail"><span data-en="ARM64 PCs">ARM64 电脑</span> · EXE<span class="download-size"></span></span><span class="action"><span data-en="Download">下载</span> <span aria-hidden="true">↓</span></span></a></li>
       <li><a class="download" data-download-platform="ios"><strong>iPhone / iPad</strong><span class="detail"><span data-en="Development build · registered devices only">开发签名 · 仅限已注册设备</span> · IPA<span class="download-size"></span></span><span class="action"><span data-en="Download">下载</span> <span aria-hidden="true">↓</span></span></a></li>
       <li><a class="download" data-download-platform="android"><strong>Android</strong><span class="detail"><span data-en="Debug build · sideload to install">调试签名 · 侧载安装</span> · APK<span class="download-size"></span></span><span class="action"><span data-en="Download">下载</span> <span aria-hidden="true">↓</span></span></a></li>
+      <li><a class="download" data-download-platform="harmonyos"><strong>HarmonyOS</strong><span class="detail"><span data-en="Developer signed · sideload to install">开发者签名 · 侧载安装</span> · HAP<span class="download-size"></span></span><span class="action"><span data-en="Download">下载</span> <span aria-hidden="true">↓</span></span></a></li>
     </ul>
     <p class="history"><a class="support-link" href="#support" data-en="Support GrokX ↓">支持 GrokX ↓</a><a href="changelog.html" data-en="Version history →">版本更新记录 →</a></p>
     </div>
@@ -548,6 +549,7 @@ return notes.filter(note =&gt; note.title.toLowerCase().includes(needle));</code
       windowsArm64: (v) => `GrokX_${v}_arm64-setup.exe`,
       ios: (v) => `GrokX-mobile-${v}.ipa`,
       android: (v) => `GrokX-mobile-${v}-debug.apk`,
+      harmonyos: (v) => `GrokX-ohos-${v}.hap`,
     };
     const list = document.querySelector('#installer-list');
     const links = [...list.querySelectorAll('[data-download-platform]')];
