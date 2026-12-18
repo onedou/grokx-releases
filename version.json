@@ -1,30 +1,30 @@
 {
-  "version": "0.129.0",
+  "version": "0.129.1",
   "date": "2026-12-18",
   "notes": {
-    "zh-CN": "Codex 在「闪电加速」旁为未提供 Persistent 的模型显示「目标」入口。使用 /goal 设定跨回合目标，并可暂停、继续或清除。支持 Persistent 的模型继续显示「持续运行」开关。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，可安装到团队已注册的设备。移动端构建号为 224。",
-    "en": "The Codex composer offers Goal next to Fast on models without Persistent. Use /goal to set an objective across turns, then pause, resume, or clear it. Models with Persistent retain their switch. The macOS app uses a development signature and has no notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices. The mobile build number is 224."
+    "zh-CN": "Codex 发出异步问答时，GrokX 会中断当前回合并保留问答卡。提交答案后在同一对话继续，等待期间排队的消息不会提前发送。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名，iOS IPA 为开发签名，仅可安装到已注册设备。移动端构建号为 225。",
+    "en": "When Codex asks an asynchronous question, GrokX interrupts the current turn and keeps the question open. Submitting the answer continues in the same chat. Queued messages wait until you answer. The macOS package is development-signed without notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA is for registered devices. The mobile build number is 225."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.129.0/GrokX_0.129.0_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.129.0/GrokX_0.129.0_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.129.0/GrokX_0.129.0_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.129.0/GrokX-mobile-0.129.0.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.129.0/GrokX-mobile-0.129.0-debug.apk"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.129.1/GrokX_0.129.1_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.129.1/GrokX_0.129.1_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.129.1/GrokX_0.129.1_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.129.1/GrokX-mobile-0.129.1.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.129.1/GrokX-mobile-0.129.1-debug.apk"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {
     "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.129.0/GrokX_0.129.0_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0NpUm5TdzlwZ0ZJQzllN2MvWjE1cE9tOHBTazlrTE9sR0hnRFZBblFDeWozK2wxVnV1TjcvU3Bhc2hYdkR5MDRZU1U0ZkMxYXVuOFdXcy9BWHZFVWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk4ODAyCWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTI5LjAKOWVud3krTWZ2RjNJMGw0amE0TUdRTmpSTmdFYWF3QWVHcGJwcm9iaHJnS3RVVDNMVjhVclh2ZDZNTVlsR3Ixcm1YQUx4TE5LUUJGZUJZNlUxbHRRQWc9PQo="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.129.1/GrokX_0.129.1_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0xRUW84Y002TFUrUlFXQ043WWxTTE90UFU1ZW1mT1pBV3lYakVBWERRWTdza3FQTHdOb3hmdmZRRzVJbkxXbTAwZXl6OFRyUUs3WGhHb1JleENlUUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk5OTg3CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTI5LjEKYzJJSVo0bFRGUlVGUlRGSC90RzlkTlZmaW10M3hTMlRqTytvVzk3ZzZXazZGYUgyc0dGb2cyT0J6TnhRVmsyQmJzdTU5TXF4aUZWbnpZUUtnUGRKQVE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.129.0/GrokX_0.129.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0dIcFRWaWw2cTZwYUFPeHNlWksxV3Vha09CemxQMDFCRVVlTjlPZzZiWjVISkdDS3dCcFR3M3BPMk5xckIwVFRWRlBjOTR5a253U3BiV0h5YkdjcHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk0MTgzCWZpbGU6R3Jva1hfMC4xMjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjkuMApJdFIvMS8ya0JvWGkxVGl2bHBWU3dhWUNheHcwMXR5elFmWkV5cERnL0VyOWRtVVF6OWFHTDZscWxFbEI4eHlEZ08rVHZ0dFVPRHlNMWNob3J1enZBUT09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.129.1/GrokX_0.129.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0t3SDU4U2Fidjh4V1RSVWovMm0wMkVoMGpoQUNPU3ZqU1p1V0RYSjh0Z3pXb3FxY05WYjFCc1ErWDVzSklUZEZET1ZnTnRzVzA1UC9XRnAyQWpsd1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjAwMDUwCWZpbGU6R3Jva1hfMC4xMjkuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjkuMQpZVlJVQ1QxclZoaHM1cEtKWGprYzAwZlJZQ1o4dkUva1crMi9maVVVNzQ4eFZmZUdrS21QNXM3dSs5S0NqY0dvV2xLYk1jbVlvYkZMUy9oditPcDJCUT09Cg=="
     },
     "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.129.0/GrokX_0.129.0_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ01mcVgyN3VQUUJ3dUo4WUh6cUUvRmRCcnZZc0ZyMEdtelVSakxncHBPeHpJN21OZ3NET3VBTWV4L0NuSllldEVPeXk0akd6ZzZhZUw5K3B6eU5nYXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk2MzY3CWZpbGU6R3Jva1hfMC4xMjkuMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyOS4wCnFrYzZGOCt1dkFLZGtEMmVqWFFvVUxZVmZRUTIzOS9zNGFwbEdHVkN5NlV4Tm11RXNTaEVrL21hc1BhbzBjcG02TGZaMURSSDBCWmpKVUJRVHVMQUNnPT0K"
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.129.1/GrokX_0.129.1_arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0c0MUliSEZWdFpMb0dQam8valEyWXQyZWcxNENrOWhaR0dqS3ZYY1VsS3FQRktVaEthZXpvUW5zbklqYTdoWUsvY25kM0RwenBBeFdHUnpZdy9QOXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjAwMTc0CWZpbGU6R3Jva1hfMC4xMjkuMV9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyOS4xCll2SnBzbnFjMDByNENVb3NoVnc2aTFISERQazZLNXJlb2hzZGlmcVA4dVZtYndyWUpVK3loMjg5QnNEYkp6N05jNzZYc1h4ajcycWdQVjc5Q1NrN0R3PT0K"
     }
   }
 }
