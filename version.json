@@ -1,31 +1,30 @@
 {
-  "version": "0.127.4",
-  "date": "2026-12-10",
+  "version": "0.128.0",
+  "date": "2026-12-18",
   "notes": {
-    "zh-CN": "修复内置 Agent 在思考阶段耗尽输出上限后整轮对话中断的问题。被截断且尚未产出答案的步骤现在会自动重试，最多两次，并提示模型基于已收集的信息直接作答；重试提示不会写入对话记录。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，只能安装到团队已注册的设备。HarmonyOS HAP 为开发者签名，需侧载安装。移动端构建号为 221。",
-    "en": "Fixed turns ending early when the built-in agent exhausted its output limit while reasoning. A step cut off before answering is now retried up to twice with a prompt to answer from the information already gathered, and that prompt is never saved to the transcript. The macOS app uses a development signature and has no notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices. The HarmonyOS HAP is developer-signed and must be sideloaded. The mobile build number is 221."
+    "zh-CN": "Codex 的「闪电加速」旁边新增「持续运行」。支持 Persistent 的模型会从当前会话的下一条消息开始使用该推理模式。macOS 为开发签名，尚未公证。Windows 安装包未签名。Android APK 为调试签名。iOS IPA 为开发签名，可安装到团队已注册的设备。移动端构建号为 223。",
+    "en": "The Codex composer now has a Persistent switch next to Fast. Supported models use Persistent reasoning from the next message in that conversation. The macOS app uses a development signature and has no notarization. Windows installers are unsigned. The Android APK is debug-signed. The development-signed iOS IPA installs on registered team devices. The mobile build number is 223."
   },
   "downloads": {
-    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_universal.dmg",
-    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_x64-setup.exe",
-    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_arm64-setup.exe",
-    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX-mobile-0.127.4.ipa",
-    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX-mobile-0.127.4-debug.apk",
-    "harmonyos": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX-ohos-0.127.4.hap"
+    "macos": "https://github.com/onedou/grokx-releases/releases/download/v0.128.0/GrokX_0.128.0_universal.dmg",
+    "windowsx64": "https://github.com/onedou/grokx-releases/releases/download/v0.128.0/GrokX_0.128.0_x64-setup.exe",
+    "windowsarm64": "https://github.com/onedou/grokx-releases/releases/download/v0.128.0/GrokX_0.128.0_arm64-setup.exe",
+    "ios": "https://github.com/onedou/grokx-releases/releases/download/v0.128.0/GrokX-mobile-0.128.0.ipa",
+    "android": "https://github.com/onedou/grokx-releases/releases/download/v0.128.0/GrokX-mobile-0.128.0-debug.apk"
   },
   "site": "https://grokx.bel.org.cn",
   "platforms": {
     "darwin-universal": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0ZmVm81S2FRZi8wcCtRMlhnOENHZk1BekkvWlF1aGFPQUc1MENlcUE5aXlPVW1VVGUrV2NHeFVsckZ0VVBkcFd6TmViUXl2VW0rbFpCanhrZDhWbUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1NjI1CWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTI3LjQKb0JnTlBsa0dHVldibnVpNmhiK215Zjdob3I1S05HZk9Ic1NIWnF1eGpORnJueFFuUVRBZ2JaaVc5QU1XS01Fa3p6dFdDS1dyc0JYRHdLKzduRDFuRFE9PQo="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.128.0/GrokX_0.128.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ08rYmpsTi9hZmRtbU5CbnJwclNCT25nR2JlVHo5eFBNOGE0cEVJelZpQjE3WUZyQU1RY05VbFZmb0xoZm9Xb25LSlIwMmZncWxsOG5tQnZaVy9MV3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg1MzAxCWZpbGU6R3Jva1guYXBwLnRhci5negl2ZXJzaW9uOjAuMTI4LjAKR1RKYkxBWXRnQ05IajlySHBhVHMvNXd0QVlXVGZQWEkzdDZ0Tm9TZmRPVFBLV1RnK1k1M3ozMnZpWS91K3pQZ2Z5VkVZd3MzcGJCT1VqTkprcGNUQkE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0pVc1pUMmM4Vnh3SHVvY0RKaWlndXpBZnJ1cnVkWGpjeEErWnVDM2ZwZVFmczNnVFArdmFqZHk4dmNtOUh2bnlUK1V2YkYxM1drcFNpYURwRXUrdHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1OTU3CWZpbGU6R3Jva1hfMC4xMjcuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjcuNApwMkhKS3hHRHgxNTlxTFJIQXEyUFRKdWJJMFc1ZzR6UGI0eHZuK3hURXpQRzZ2Mld6Q2pHbUV2SHFhNHhoTndYL1ZvQnNBSFVGTjVBRXUxTU9EMlBDQT09Cg=="
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.128.0/GrokX_0.128.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ09OTmhlK1RKMit5M1pFSDArZDZIU3VSbVpNNzhTMjFhc2JPWUR6S05IdzV4UTIwY0I1K1BWSWw4R0xDMUl1NCs5dFgyWlY0aTJWd3plMm13ZHdsL3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg1MjIxCWZpbGU6R3Jva1hfMC4xMjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjguMApheXY3cVB1VFAvR2VWNCtOU09wWnZzekpRMVA4NWkxZCtUdzR0T3pUWHlqNU5IdmErRmVhVVk2OFVqRDQyMmF2MzFZbk9VbVBMWU9RaHVjRWFwSjVDdz09Cg=="
     },
     "windows-aarch64": {
-      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.127.4/GrokX_0.127.4_arm64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ015Kzh3NlpqUjdncW5XSEpqVDRnK1dvZXc0WE91and0V05rNkRuSGZ4dnVSMS9sOHJNR1JEY2ViYTJmZnFEZVYzUUZrcHExaW93b0RpZU5rM1ovcHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ3MDQxCWZpbGU6R3Jva1hfMC4xMjcuNF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyNy40CmpyenBLTWx1TjVlZ3REWDhmMXc5T1NoL3NpTWhEVjEyamFFbkV0bG1lSmFzZW5XSXljekluWmVXSHFxemtDc3NpeEdoRC9pb2xFRk55ZkRnclJ5ZEFBPT0K"
+      "url": "https://github.com/onedou/grokx-releases/releases/download/v0.128.0/GrokX_0.128.0_arm64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeTg0amd1V1orZ0w0cmlMZUhHc3h6YmdRTkJGaVhWdk9oOGh0NkhNbTJuVTArZEpFY2N2eDJWUXF4N3R4dXB6Mm5qQ0ppV0hFNkExQzJjN3JySkhOcnhLWHV2dTY4cUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg1Mzk3CWZpbGU6R3Jva1hfMC4xMjguMF9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyOC4wCkp0UmJNSHJ3Y1EwbzN4Vmo1N3pIcWUrdkhnNjZXcjhyUE9zZlRWNXFBN1JXcHpnNFlpL0l2bFFDUkdoaE9XLzBkaUJKR1JrSUg1aWJUUDlTZWhnYUNBPT0K"
     }
   }
 }
